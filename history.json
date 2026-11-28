@@ -1408,5 +1408,39 @@
     "status": "uploaded",
     "thumbnail_status": "uploaded",
     "youtube_video_id": "oMRKBArQoYs"
+  },
+  {
+    "id": "20261128T215030Z-a265f933",
+    "topic": "How to use iPhone's built-in Visual Lookup feature in the Photos app to instantly identify plants, dog breeds, or landmarks from your pictures without downloading third-party apps.",
+    "title": "Visual Lookup iPhone Trick to Instantly Identify Anything",
+    "description": "Learn how to use iPhone's built-in Visual Lookup feature in the Photos app to instantly identify plants, dog breeds, and landmarks without downloading any extra apps.",
+    "tags": [
+      "Visual Lookup iPhone",
+      "iPhone Photos app trick",
+      "identify plants with iPhone",
+      "beginner tech tips",
+      "hidden iPhone features",
+      "useful phone tricks"
+    ],
+    "script": "Did you know your iPhone can instantly identify plants, dog breeds, and landmarks without downloading any third-party apps? Just open any picture in your Photos app, tap the info icon at the bottom, and select Look Up. Instantly, your iPhone analyzes the image and gives you detailed information right on your screen.",
+    "keywords": [
+      "person opening Photos app on iPhone",
+      "tapping the info icon at the bottom of the photo",
+      "selecting Look Up from the menu",
+      "viewing detailed plant or landmark information on screen"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "en-US-GuyNeural",
+    "clip_ids": [
+      7610987,
+      27616843,
+      13441347,
+      7278699
+    ],
+    "video_path": "output/20261128T215030Z-a265f933/final.mp4",
+    "thumbnail_path": "output/20261128T215030Z-a265f933/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-11-28T21:52:29.375042+00:00",
+    "status": "generated"
   }
 ]
