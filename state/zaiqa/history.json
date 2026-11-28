@@ -795,5 +795,43 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "sXvwq4bxNNE"
+  },
+  {
+    "id": "20261128T184326Z-4e7ac074",
+    "topic": "Kotli Azad Kashmir ka traditional 'Riwaj' ya 'Kachori' nashta banane ka tareeqa aur iski wahan ki local dairy aur purani pahari riwayat se jurhi kahani",
+    "title": "Kachori nashta recipe: Kotli Azad Kashmir ki traditional dish",
+    "description": "Seekhiye Kotli Azad Kashmir ka traditional Kachori nashta banane ka tareeqa aur iski local dairy se jurhi riwayat. Yeh simple guide aapko authentic breakfast recipe ghar par banana sikhati hai.",
+    "tags": [
+      "Kachori nashta recipe",
+      "Kotli Azad Kashmir food",
+      "traditional Kashmiri breakfast",
+      "Pakistani regional foods",
+      "Kachori banane ka tareeqa",
+      "local dairy recipes"
+    ],
+    "script": "Kotli Azad Kashmir ka traditional Kachori nashta tyar karne ke liye maiday ki dough mein masalaydaar dal ki stuffing bhari jati hai. Isay garam ghee mein fry karke khasta banaya jata hai. Wahan ki purani riwayat ke mutabiq yeh nashta local fresh dairy ki chai ke sath serve hota hai, jo iska taste mazeed barha deta hai.",
+    "narration_script": "Kotli Azad Kashmir ka traditional Kachori nashta tayar karne ke liye maiday ki dough mein masalaydaar daal ki stuffing bhari jati hai. Isay pure garam ghee mein golden brown hone tak fry kiya jata hai taake yeh bilkul khasta ban jaye. Wahan ki purani riwayat ke mutabiq yeh mazedaar nashta local fresh dairy ki garam chai ke sath serve kiya jata hai, jo iske traditional taste ko aur bhi lajawab bana deta hai aur wahan ke logon ki subah ka khaas hissa hai.",
+    "keywords": [
+      "Kachori dough preparation with dal stuffing",
+      "frying Kachori in hot ghee",
+      "pouring local fresh dairy tea in cup",
+      "serving crispy Kachori with tea"
+    ],
+    "hook_style": "top_3",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      6680719,
+      38858166,
+      36107362,
+      34900092
+    ],
+    "video_path": "output/zaiqa/20261128T184326Z-4e7ac074/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261128T184326Z-4e7ac074/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-11-28T18:45:19.512509+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "JXB8H83-xv0"
   }
 ]
