@@ -833,5 +833,43 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "JXB8H83-xv0"
+  },
+  {
+    "id": "20261129T190221Z-099d11f2",
+    "topic": "Muzaffarabad Azad Kashmir ki traditional dish 'Kalari Cheese' ko taway par sek kar makhan ke sath banane ka tareeqa aur iski wahan ke pahari gawaloin aur local dairy ki purani riwayat",
+    "title": "Kalari Cheese Recipe: Muzaffarabad ki Traditional Dish",
+    "description": "Seekhiye Muzaffarabad ki traditional dish Kalari Cheese ko taway par makhan ke sath banane ka asaan tareeqa aur iski purani riwayat.",
+    "tags": [
+      "Kalari Cheese",
+      "Muzaffarabad food",
+      "Azad Kashmir cuisine",
+      "traditional cheese recipe",
+      "Pakistani regional food",
+      "local dairy tradition"
+    ],
+    "script": "Muzaffarabad ki traditional Kalari cheese ko taway par makhan ke sath sek kar tayyar karna behad asaan hai. Pahari gawaloin aur local dairy ki yeh purani riwayat kafi mashhoor hai. Subah ya shaam ke waqt isay taway par halka brown honay tak seken. Jab yeh bahar se crispy aur andar se soft ho jaye, toh garam garam serve karen.",
+    "narration_script": "Muzaffarabad ki traditional Kalari cheese ko taway par makhan ke sath sek kar tayyar karna behad asaan aur mazedaar hai. Pahari gawaloin aur local dairy ki yeh purani riwayat wahan ki cultural heritage ka ek ahem hissa mani jati hai. Subah ya shaam ke waqt isay taway par halka brown honay tak seken. Jab yeh bahar se crispy aur andar se soft ho jaye, toh isay garam garam plate mein nikal kar serve karen.",
+    "keywords": [
+      "fresh Kalari cheese on wooden board",
+      "melting butter on hot iron tawa",
+      "frying Kalari cheese with butter",
+      "crispy golden fried cheese ready"
+    ],
+    "hook_style": "story",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      6663326,
+      28478271,
+      40993311,
+      37714300
+    ],
+    "video_path": "output/zaiqa/20261129T190221Z-099d11f2/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261129T190221Z-099d11f2/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-11-29T19:04:11.988004+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "X2TIomqKqfE"
   }
 ]
