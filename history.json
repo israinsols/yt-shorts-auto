@@ -1442,5 +1442,38 @@
     "duration_seconds": 20.98,
     "created_at": "2026-11-28T21:52:29.375042+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261201T045203Z-8dbe33b8",
+    "topic": "How to use iPhone's built-in Home Screen customization to hide unused apps and reduce digital clutter without downloading third-party launchers.",
+    "title": "iPhone Home Screen Customization: Hide Apps to Declutter",
+    "description": "Learn how to use iPhone Home Screen customization to hide unused apps and reduce digital clutter in seconds without downloading third-party apps.",
+    "tags": [
+      "iPhone Home Screen customization",
+      "hide apps iPhone",
+      "reduce digital clutter",
+      "iPhone productivity hacks",
+      "beginner tech tips"
+    ],
+    "script": "Clean up your iPhone instantly by hiding unused apps without deleting them. First, press and hold any app, then tap Edit Home Screen. Second, tap the minus icon on the app you want to hide and select Remove from Home Screen. Finally, tap Done. Your apps are now hidden in your App Library for a clutter free display.",
+    "keywords": [
+      "finger pressing and holding an app icon on an iPhone screen",
+      "tapping remove from home screen on an app menu",
+      "tapping done in the top right corner of an iPhone screen",
+      "clean iPhone home screen showing fewer app icons"
+    ],
+    "hook_style": "top_3",
+    "voice": "en-GB-SoniaNeural",
+    "clip_ids": [
+      6278948,
+      6962433,
+      6375965,
+      6787449
+    ],
+    "video_path": "output/20261201T045203Z-8dbe33b8/final.mp4",
+    "thumbnail_path": "output/20261201T045203Z-8dbe33b8/thumbnail.jpg",
+    "duration_seconds": 21.5,
+    "created_at": "2026-12-01T04:54:09.051128+00:00",
+    "status": "generated"
   }
 ]
