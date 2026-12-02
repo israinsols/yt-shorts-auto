@@ -1475,5 +1475,38 @@
     "duration_seconds": 21.5,
     "created_at": "2026-12-01T04:54:09.051128+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261202T123531Z-f89c733d",
+    "topic": "How to use iPhone's built-in Reduce White Point feature to instantly lower your screen brightness below the standard minimum limit for comfortable night reading without downloading extra apps.",
+    "title": "Reduce White Point on iPhone: Lower Screen Brightness Beyond Minimum",
+    "description": "Learn how to use the built-in Reduce White Point feature on your iPhone to lower your screen brightness below the standard minimum limit for comfortable night reading.",
+    "tags": [
+      "Reduce White Point iPhone",
+      "lower screen brightness iPhone",
+      "iPhone night reading trick",
+      "hidden iPhone features",
+      "beginner tech tips"
+    ],
+    "script": "You can make your iPhone screen dimmer than the normal minimum setting for comfortable night reading without downloading any apps. Open the Settings app, tap Accessibility, then tap Display and Text Size. Scroll down, turn on Reduce White Point, and drag the slider to instantly lower your screen brightness.",
+    "keywords": [
+      "finger tapping Settings app on iPhone home screen",
+      "tapping Accessibility and Display and Text Size menu items",
+      "toggling on the Reduce White Point switch",
+      "dragging the percentage slider to darken the phone display"
+    ],
+    "hook_style": "story",
+    "voice": "en-GB-RyanNeural",
+    "clip_ids": [
+      6279147,
+      7417209,
+      6520437,
+      38901947
+    ],
+    "video_path": "output/20261202T123531Z-f89c733d/final.mp4",
+    "thumbnail_path": "output/20261202T123531Z-f89c733d/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-02T12:37:07.446025+00:00",
+    "status": "generated"
   }
 ]
