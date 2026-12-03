@@ -1508,5 +1508,38 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-02T12:37:07.446025+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261203T164613Z-69dccfd0",
+    "topic": "How to use iPhone's built-in Sound Recognition feature to automatically alert you to smoke alarms, doorbells, or crying babies without downloading extra apps.",
+    "title": "iPhone Sound Recognition: How to Alert for Smoke Alarms & Babies",
+    "description": "Learn how to use iPhone Sound Recognition to automatically alert you for smoke alarms and crying babies without extra apps.",
+    "tags": [
+      "iPhone Sound Recognition",
+      "iPhone accessibility features",
+      "smartphone tips for beginners",
+      "useful iPhone tricks",
+      "automated phone alerts"
+    ],
+    "script": "Want your iPhone to listen for smoke alarms or a crying baby for free? Open Settings, tap Accessibility, and select Sound Recognition. Turn it on, tap Sounds, and toggle your alerts. Now, your phone will instantly notify you whenever it hears those specific sounds in your home.",
+    "keywords": [
+      "person tapping Accessibility in iPhone Settings",
+      "finger toggling Sound Recognition switch on",
+      "selecting specific sounds like smoke alarm",
+      "iPhone displaying sound alert notification banner"
+    ],
+    "hook_style": "question",
+    "voice": "en-US-AriaNeural",
+    "clip_ids": [
+      36561269,
+      9465636,
+      7325837,
+      7821861
+    ],
+    "video_path": "output/20261203T164613Z-69dccfd0/final.mp4",
+    "thumbnail_path": "output/20261203T164613Z-69dccfd0/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-03T16:48:20.218705+00:00",
+    "status": "generated"
   }
 ]
