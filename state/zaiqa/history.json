@@ -906,5 +906,39 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-02T08:35:04.018074+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261203T130927Z-daae58e4",
+    "topic": "Khairpur ki traditional 'Khajoor ki Barfi' ko local khajooron aur desi ghee ke sath banane ka tareeqa aur iski wahan ke qadeem khajoor ke baghaat aur riyasat-e-Khairpur ki purani kahani",
+    "title": "Khajoor ki Barfi Recipe: Khairpur ki Traditional Mithai",
+    "description": "Seekhye Khairpur ki traditional Khajoor ki Barfi banane ka asaan tareeqa local khajooron aur desi ghee ke sath.",
+    "tags": [
+      "Khajoor ki Barfi",
+      "Khairpur traditional food",
+      "Pakistani regional foods",
+      "Desi ghee sweets",
+      "Khajoor Barfi recipe"
+    ],
+    "script": "Khairpur ki mashhoor Khajoor ki Barfi banana behtareen aur asaan hai. Riyasat-e-Khairpur ke qadeem khajoor ke baghaat ki ye mithai local khajooron aur desi ghee se banti hai. Sab se pehle khajooron ka paste banayein. Phir ise desi ghee mein halki aanch par bhunayen jab tak ghaara paste tayar ho jaye aur lazeez barfi ban kar samne aaye.",
+    "narration_script": "Khairpur ki mashhoor Khajoor ki Barfi banana behtareen aur asaan hai. Riyasat-e-Khairpur ke qadeem khajoor ke baghaat se jurri ye riwayati mithai local khajooron aur pure desi ghee se tayar ki jati hai. Iska tareeqa yeh hai ke sab se pehle khajooron ka naram paste banaya jata hai. Uske baad ise desi ghee mein halki aanch par achi tarah bhuna jata hai, jab tak ke ye ghaara ho kar ek lazeez aur khalis barfi ki shakal ikhtiyar kar le.",
+    "keywords": [
+      "dates palm trees orchard",
+      "mashed dates bowl",
+      "desi ghee in pan cooking",
+      "traditional sweet barfi piece"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      14160252,
+      7613569,
+      37490601,
+      9347893
+    ],
+    "video_path": "output/zaiqa/20261203T130927Z-daae58e4/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261203T130927Z-daae58e4/thumbnail.jpg",
+    "duration_seconds": 20.96,
+    "created_at": "2026-12-03T13:11:23.320870+00:00",
+    "status": "generated"
   }
 ]
