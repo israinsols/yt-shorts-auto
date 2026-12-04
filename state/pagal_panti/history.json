@@ -827,5 +827,34 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "hQ1Y7uz1Q4k"
+  },
+  {
+    "id": "20261204T234658Z-4eb098f9",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana pencil box khol kar dekhein aur andar se wo rubber nikal aaye jo aapne kabhi khushboo sungne ke liye kharidi thi aur ab wo patthar ban chuki ho.",
+    "title": "Purana pencil box aur patthar bani khushboo wali rubber",
+    "description": "Raat ko purana pencil box kholne par wo rubber mil jana jo sirf khushboo sungne ke liye kharidi thi aur ab patthar ban chuki hai.",
+    "tags": [
+      "desi comedy",
+      "school days",
+      "pencil box",
+      "pakistani memes",
+      "relatable humor"
+    ],
+    "script": "Raat ko achanak purana pencil box kholo toh wo zamane purani rubber yaad aa jati hai. Bachpan mein hum isay sirf khushboo sungne ke liye kharidtay thay. Aaj dekha toh wo rubber nahi balkay aik mukammal patthar ban chuki thi. Itni sakht ke is se tou ab deewar mein keel bhi thok lo.",
+    "narration_script": "رات کو جب اچانک پرانا پنسل باکس کھول کر دیکھا جائے تو وہ زمانے پرانی ربڑ یاد آ جاتی ہے۔ بچپن میں ہم اس مٹانے والی ربڑ کو پڑھنے کے لیے نہیں بلکہ صرف اس کی میٹھی خوشبو سونگھنے کے لیے خریدا کرتے تھے۔ آج برسوں بعد جب اسے ہاتھ لگایا تو وہ اب ربڑ نہیں رہی بلکہ پتھر کا ایک ناقابل شکست ٹکڑا بن چکی ہے۔ حالت یہ ہو چکی ہے کہ اب اس سے دیوار میں لوہے کی کیل بھی باسانی ٹھونکی جا سکتی ہے۔",
+    "keywords": [
+      "runner game collecting glowing coins",
+      "runner game character jumping over high obstacles",
+      "runner game shifting lanes quickly",
+      "endless runner game character sprinting fast"
+    ],
+    "hook_style": "top_3",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261204T234658Z-4eb098f9/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261204T234658Z-4eb098f9/thumbnail.jpg",
+    "duration_seconds": 23.98,
+    "created_at": "2026-12-04T23:48:12.134215+00:00",
+    "status": "generated"
   }
 ]
