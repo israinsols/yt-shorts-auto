@@ -1541,5 +1541,38 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-03T16:48:20.218705+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261204T220620Z-05fe1a54",
+    "topic": "How to use iPhone's built-in Built-in QR Code Scanner shortcut in the Control Center to instantly scan codes without opening the Camera app or tapping random pop-up links.",
+    "title": "iPhone QR Code Scanner Shortcut: Scan Instantly Without Camera App",
+    "description": "Learn how to use the built-in iPhone QR Code Scanner shortcut in your Control Center to scan codes instantly without opening the Camera app.",
+    "tags": [
+      "iPhone QR Code Scanner",
+      "iPhone tricks",
+      "Control Center shortcut",
+      "tech tips for beginners",
+      "productivity hacks"
+    ],
+    "script": "Stop opening your camera app to scan QR codes. You can instantly scan them straight from your Control Center. First, open Settings, tap Control Center, and add the QR Code Scanner tile. Now, just swipe down from the top right of your screen and tap the scanner icon to read any code instantly.",
+    "keywords": [
+      "person tapping iPhone camera app icon",
+      "iPhone settings menu scrolling to Control Center",
+      "swiping down iPhone screen to show Control Center",
+      "scanning a QR code instantly using the shortcut"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "en-US-GuyNeural",
+    "clip_ids": [
+      18516736,
+      5075219,
+      10145286,
+      7287317
+    ],
+    "video_path": "output/20261204T220620Z-05fe1a54/final.mp4",
+    "thumbnail_path": "output/20261204T220620Z-05fe1a54/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-04T22:07:36.068672+00:00",
+    "status": "generated"
   }
 ]
