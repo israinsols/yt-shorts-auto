@@ -940,5 +940,40 @@
     "duration_seconds": 20.96,
     "created_at": "2026-12-03T13:11:23.320870+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261204T193825Z-4c14ce67",
+    "topic": "Haripur ka traditional 'Tel Walay Naan' ko tandoor mein til aur desi ghee ke sath banane ka tareeqa aur iski wahan ke qadeem trade routes aur local farming ki purani riwayat",
+    "title": "Tel Walay Naan of Haripur: Recipe, Sesame, and Desi Ghee",
+    "description": "Discover how Haripur's traditional Tel Walay Naan is made in the tandoor with sesame seeds and desi ghee, reflecting local farming and historical trade route traditions.",
+    "tags": [
+      "Tel Walay Naan",
+      "Haripur food",
+      "Pakistani regional food",
+      "traditional tandoor naan",
+      "desi ghee recipes",
+      "local food history"
+    ],
+    "script": "Haripur ka famous Tel Wala Naan banana asaan hai. Pehlay maiday ki dough tayyar karein aur us par khoob til lagayein. Phir isay garam tandoor mein lagayein taake yeh crispy ho jaye. Akhir mein is par khalis desi ghee lagatay hain, jis se iska zaiqa aur khushbu lajawab ho jati hai.",
+    "narration_script": "Haripur ka mashhoor Tel Wala Naan tandoor mein tayyar karne ka tareeqa behad dilchasp hai. Sab se pehlay maiday ki achi tarah dough banayi jati hai aur us par safaid til chirkay jatay hain. Phir is raw naan ko matti ke garam tandoor ki deewar par lagaya jata hai taake yeh achi tarah bake ho kar crispy ho jaye. Tandoor se nikalne ke foran baad is par khalis desi ghee lagaya jata hai, jo iski purani riwayat aur local farming ki pehchan hai.",
+    "keywords": [
+      "raw dough with sesame seeds",
+      "baking naan in traditional tandoor oven",
+      "pouring desi ghee on hot naan",
+      "fresh crispy tel wala naan"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      34721962,
+      38483157,
+      36180237,
+      36179892
+    ],
+    "video_path": "output/zaiqa/20261204T193825Z-4c14ce67/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261204T193825Z-4c14ce67/thumbnail.jpg",
+    "duration_seconds": 20.11,
+    "created_at": "2026-12-04T19:39:42.856125+00:00",
+    "status": "generated"
   }
 ]
