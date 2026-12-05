@@ -1574,5 +1574,39 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-04T22:07:36.068672+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261205T215819Z-a77d2f89",
+    "topic": "How to use iPhone's built-in Built-in Magnifier smart detection feature to instantly describe scenes or read text out loud for visually impaired users without downloading extra apps.",
+    "title": "iPhone Magnifier Smart Detection: Instantly Describe Scenes and Read Text",
+    "description": "Learn how to use the built-in iPhone Magnifier smart detection feature to instantly read text out loud and describe your surroundings without downloading extra apps.",
+    "tags": [
+      "iPhone Magnifier",
+      "accessibility features",
+      "read text out loud",
+      "visual assistance tech",
+      "iPhone accessibility tricks",
+      "beginner tech tips"
+    ],
+    "script": "Did you know your iPhone can instantly read text and describe surroundings out loud for you? Just open the built-in Magnifier app. Tap the people icon and switch to detection mode. Point your camera anywhere to hear a full audio description of objects, people, and written signs instantly.",
+    "keywords": [
+      "person opening Magnifier app on iPhone",
+      "tapping the people icon in Magnifier",
+      "switching to detection mode on screen",
+      "pointing iPhone camera at signs and objects"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "en-GB-SoniaNeural",
+    "clip_ids": [
+      7431687,
+      8085484,
+      41379413,
+      7669201
+    ],
+    "video_path": "output/20261205T215819Z-a77d2f89/final.mp4",
+    "thumbnail_path": "output/20261205T215819Z-a77d2f89/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-12-05T22:00:21.457337+00:00",
+    "status": "generated"
   }
 ]
