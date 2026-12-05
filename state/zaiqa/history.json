@@ -975,5 +975,40 @@
     "duration_seconds": 20.11,
     "created_at": "2026-12-04T19:39:42.856125+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261205T190810Z-211211c6",
+    "topic": "Gujrat ki traditional dish 'Patisa' (Papri Halwa) ko desi ghee aur besan se lambi aanch par tayar karne ka riwayati tareeqa aur iski is qadeem industrial shahar ki purani meethi riwayat se jurhi kahani",
+    "title": "Gujrat ka Patisa: Desi Ghee aur Besan se Banta Riwayati Papri Halwa",
+    "description": "Gujrat ke mashhoor Patisa ya Papri Halwa ki desi ghee aur besan se lambi aanch par tayar hone wali purani riwayat ko janiye.",
+    "tags": [
+      "Patisa sweet",
+      "Gujrat traditional food",
+      "Papri halwa recipe",
+      "Pakistani regional foods",
+      "Desi ghee sweets",
+      "Gujrat food history"
+    ],
+    "script": "Gujrat ka mashhoor Patisa, jo Papri Halwa bhi kehlata hai, desi ghee aur besan se banta hai. Yeh mithai lambi aanch par pakakar tayar ki jati hai, jisse iski khas parrein banti hain. Is qadeem industrial shahar ki yeh meethi riwayat yahan ki pehchan hai, jo sadiyon se chali aa rahi hai.",
+    "narration_script": "گجرات کا مشہور پتیسہ، جو پاپڑی حلوہ بھی کہلاتا ہے، اصلی دیسی گھی اور بیسن سے تیار کیا جاتا ہے۔ اس روایتی مٹھائی کو بنانے کا طریقہ یہ ہے کہ خالص اجزاء کو لمبی آنچ پر مسلسل پکایا جاتا ہے، جس سے اس کی خستہ اور پرت دار ساخت بنتی ہے۔ صنعتی شہر گجرات کی یہ میٹھی روایت یہاں کے کاریگروں کی صدیوں پرانی مہارت اور مقامی ثقافت کی ایک ایسی زندہ اور مستند تاریخ ہے جو آج بھی ہر خاص و عام میں یکساں مقبول ہے۔",
+    "keywords": [
+      "traditional sweet shop in Gujrat Pakistan",
+      "fresh besan and desi ghee preparation",
+      "cooking halwa slowly on large fire",
+      "flaky layers of golden patisa sweet"
+    ],
+    "hook_style": "top_3",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      35300928,
+      40753165,
+      34776036,
+      6419985
+    ],
+    "video_path": "output/zaiqa/20261205T190810Z-211211c6/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261205T190810Z-211211c6/thumbnail.jpg",
+    "duration_seconds": 23.99,
+    "created_at": "2026-12-05T19:09:49.216111+00:00",
+    "status": "generated"
   }
 ]
