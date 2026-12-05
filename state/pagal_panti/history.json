@@ -856,5 +856,34 @@
     "duration_seconds": 23.98,
     "created_at": "2026-12-04T23:48:12.134215+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261205T230042Z-4207d7c7",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka geometry box khol kar dekhein aur andar se wo gol wala compass nikal aaye jise dekh kar aapko lage ke aapne koi khufia hathiyar dhoond liya hai jisse aap geometry paper mein aaram se world map bana sakte hain.",
+    "title": "Purana Geometry Box aur Gol Compass ka Khufia Hathiyar",
+    "description": "Raat ke waqt purana school ka geometry box kholne par wo gol compass achanak ek khufia hathiyar lagne lagta hai.",
+    "tags": [
+      "geometry box",
+      "pakistani comedy",
+      "school days",
+      "relatable humor",
+      "desi jokes"
+    ],
+    "script": "Raat ko achanak almari saaf kartay huay purana geometry box mila. Andar dekha toh wo lohay wala gol compass chamak raha tha. Kasam se aisay laga jaisey koi atom bomb ya khufia hathiyar dhoond liya ho. Ye soch kar dil khush ho gaya ke isay to abhi board exam mein aaram se pura world map banaya ja sakta hai.",
+    "narration_script": "رات کو اچانک الماری صاف کرتے ہوئے پرانا اسکول کا جومیٹری باکس ہاتھ لگ گیا۔ اندر دیکھا تو وہ لوہے والا گول کمپس ایسے چمک رہا تھا جیسے ہم نے کوئی ایٹم بم یا خفیہ ہتھیار ڈھونڈ لیا ہو۔ یہ سوچ کر دل باغ باغ ہو گیا کہ اس خطرناک نوکیلے اوزار سے تو ہم بورڈ کے امتحان میں پوری دنیا کا نقشہ منٹوں میں بنا سکتے ہیں، بس اب دنیا فتح کرنے کی کسر باقی رہ گئی تھی!",
+    "keywords": [
+      "character sprinting gameplay",
+      "jumping over obstacles gameplay",
+      "shifting lanes gameplay",
+      "collecting coins gameplay"
+    ],
+    "hook_style": "story",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261205T230042Z-4207d7c7/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261205T230042Z-4207d7c7/thumbnail.jpg",
+    "duration_seconds": 22.73,
+    "created_at": "2026-12-05T23:01:55.148921+00:00",
+    "status": "generated"
   }
 ]
