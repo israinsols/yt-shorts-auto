@@ -1608,5 +1608,40 @@
     "duration_seconds": 20.98,
     "created_at": "2026-12-05T22:00:21.457337+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261206T220020Z-1073be6a",
+    "topic": "How to use iPhone's built-in Built-in Live Activities feature on the Lock Screen to track flight statuses or food deliveries in real time without opening apps.",
+    "title": "Live Activities: Track Flights and Food on Your Lock Screen",
+    "description": "Learn how to use iPhone Live Activities to track flight statuses and food deliveries in real time right on your Lock Screen.",
+    "tags": [
+      "Live Activities",
+      "iPhone tips",
+      "track flight status",
+      "food delivery tracker",
+      "iOS productivity",
+      "Lock Screen widgets",
+      "beginner tech help"
+    ],
+    "script": "Track flights and food deliveries instantly on your iPhone Lock Screen without opening any apps using Live Activities. First, start an order or flight tracking in a supported app. Next, lock your phone and watch real-time updates appear right on your screen. You will always see the latest progress instantly at a glance.",
+    "keywords": [
+      "person tapping food delivery app on iPhone",
+      "user locking iPhone screen",
+      "close-up of iPhone Lock Screen showing delivery progress",
+      "glance at iPhone Lock Screen with flight status widget"
+    ],
+    "hook_style": "top_3",
+    "voice": "en-GB-RyanNeural",
+    "clip_ids": [
+      7706014,
+      6611945,
+      5834558,
+      20714044
+    ],
+    "video_path": "output/20261206T220020Z-1073be6a/final.mp4",
+    "thumbnail_path": "output/20261206T220020Z-1073be6a/thumbnail.jpg",
+    "duration_seconds": 20.33,
+    "created_at": "2026-12-06T22:02:41.518406+00:00",
+    "status": "generated"
   }
 ]
