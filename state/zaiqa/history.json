@@ -1010,5 +1010,41 @@
     "duration_seconds": 23.99,
     "created_at": "2026-12-05T19:09:49.216111+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261206T190558Z-75116051",
+    "topic": "Rawalakot Azad Kashmir ka traditional 'Sidra' ya local corn bread ko mitti ke taway par desi ghee ke sath banane ka tareeqa aur iski wahan ke pahari kisanon ki purani riwayat",
+    "title": "Sidra recipe: Rawalakot ka mitti ke taway wala traditional corn bread",
+    "description": "Seekhiye Rawalakot Azad Kashmir ka traditional Sidra ya local corn bread mitti ke taway par desi ghee ke sath banane ka asaan tareeqa aur iski riwayat.",
+    "tags": [
+      "Sidra recipe",
+      "Rawalakot corn bread",
+      "Azad Kashmir food",
+      "mittal tawa bread",
+      "desi ghee recipe",
+      "pakistani regional food",
+      "traditional bread"
+    ],
+    "script": "Rawalakot Azad Kashmir ke pahari kisan sadiyon se mitti ke taway par 'Sidra' banate aaye hain. Makki ke aate ko paani mein goondh kar is moti roti ko taway par dala jata hai. Jab ye halki brown ho jaye, toh is par bharpoor desi ghee lagaya jata hai. Ye local kisanon ki sadiyon purani aur sehatmand riwayat ka hissa hai.",
+    "narration_script": "Rawalakot Azad Kashmir ke pahari kisan sadiyon se mitti ke taway par 'Sidra' banate chale aa rahe hain. Makki ke aate ko sada paani mein goondh kar is moti roti ko garam mitti ke taway par sekha jata hai. Jab ye dono taraf se achi tarah pak kar tayyar ho jaye, toh is par khalis desi ghee lagaya jata hai. Ye wahan ke kisanon ki purani aur mausam ke mutabiq ghazai riwayat ka ek aham hissa hai jo aaj bhi shauk se khaya jata hai.",
+    "keywords": [
+      "corn flour dough preparation",
+      "clay griddle on fire",
+      "traditional bread cooking",
+      "desi ghee pouring"
+    ],
+    "hook_style": "story",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      32402017,
+      31011014,
+      30524768,
+      30044482
+    ],
+    "video_path": "output/zaiqa/20261206T190558Z-75116051/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261206T190558Z-75116051/thumbnail.jpg",
+    "duration_seconds": 20.09,
+    "created_at": "2026-12-06T19:07:08.627180+00:00",
+    "status": "generated"
   }
 ]
