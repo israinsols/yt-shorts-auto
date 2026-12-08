@@ -1046,5 +1046,41 @@
     "duration_seconds": 20.09,
     "created_at": "2026-12-06T19:07:08.627180+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261208T002207Z-273c12d1",
+    "topic": "Mirpurkhas ki traditional dish 'Dal Pakwan' ko crispy puri aur chanay ki daal ke sath banane ka riwayati tareeqa aur iski wahan ke qadeem traders aur local mitti ki purani kahani",
+    "title": "Dal Pakwan Recipe: Mirpurkhas Ki Riwayati Dish Banane Ka Tareeqa",
+    "description": "Seekhiye Mirpurkhas ki traditional Dal Pakwan banane ka riwayati tareeqa. Yeh video crispy puri aur chanay ki daal ki is classic local dish ki khass kahani batati hai.",
+    "tags": [
+      "Dal Pakwan recipe",
+      "Mirpurkhas food",
+      "Pakistani regional foods",
+      "traditional Dal Pakwan",
+      "chanay ki daal puri",
+      "local food history",
+      "Sindhi breakfast"
+    ],
+    "script": "Kya aap jaante hain Mirpurkhas ki mashhoor Dal Pakwan kaise banti hai? Yahan ke qadeem traders yeh riwayati nashta laaye thay. Isay banane ke liye pehle chanay ki daal ko laal mirch aur haldi ke sath ubalain. Phir maiday ki crispy puri bail kar tel mein fry karein. Garam daal ko crispy puri ke sath serve karein.",
+    "narration_script": "Kya aap jaante hain ke Mirpurkhas ki mashhoor aur lazeez Dal Pakwan kaise tayyar ki jati hai? Is riwayati dish ki shuruaat yahan ke qadeem traders ke dour se milti hai. Isay bananey ke liye sab se pehle chanay ki daal ko khas masalon ke sath ubala jata hai. Is ke baad maida bail kar us ki crispy puris tayyar ki jati hain. Aakhir mein is garam aur mazedar daal ko qareeb se pesh kiye jane wali crispy puri ke sath garma garam serve kiya jata hai.",
+    "keywords": [
+      "boiled chana dal in bowl",
+      "rolling white flour dough",
+      "frying crispy puris in oil",
+      "serving dal pakwan on plate"
+    ],
+    "hook_style": "question",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      20598198,
+      7423915,
+      35470219,
+      39958673
+    ],
+    "video_path": "output/zaiqa/20261208T002207Z-273c12d1/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261208T002207Z-273c12d1/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-12-08T00:24:33.415394+00:00",
+    "status": "generated"
   }
 ]
