@@ -1082,5 +1082,40 @@
     "duration_seconds": 20.98,
     "created_at": "2026-12-08T00:24:33.415394+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261208T221533Z-c7b1e5ab",
+    "topic": "Kot Diji ka traditional 'Kundan' ya local sweet dish ko desi ghee aur khoya se banane ka riwayati tareeqa aur iski wahan ke qadeem Kot Diji fort aur Indus valley civilization ke qadeem asar-e-qadeema se jurhi kahani",
+    "title": "Kot Diji Kundan Sweet: Asli Desi Ghee Aur Khoya Recipe",
+    "description": "Discover how to make traditional Kot Diji Kundan sweet using pure desi ghee and khoya, inspired by the heritage of the ancient fort and Indus Valley civilization.",
+    "tags": [
+      "Kot Diji Kundan",
+      "Pakistani regional sweets",
+      "desi ghee recipes",
+      "traditional khoya sweet",
+      "Indus Valley food history",
+      "Khairpur local food"
+    ],
+    "script": "Kot Diji ka riwayati Kundan sweet desi ghee aur khoya se tayyar hota hai. Log kehte hain iska talluq Indus Valley civilization se hai, lekin yeh ek muqami riwayat hai. Asli recipe mein khoya aur ghee ko halki aanch par bhun kar barfi jaisi shakal di jati hai, jo is qadeem qile ke qareeb shauk se khayi jati hai.",
+    "narration_script": "Kot Diji ka riwayati Kundan sweet khalis desi ghee aur khoya se tayyar kiya jata hai. Log isay wahan ki qadeem Indus Valley civilization aur Kot Diji fort ki tareekh se jortay hain, jo ke aik muqami riwayat hai. Is mithi dish ko bananey ke liye khoya aur ghee ko baray pyar se halki aanch par bhun kar tayyar kiya jata hai, jo is ilaeqay ki pehchan hai aur yahan ke puranay qile ke qareeb buhat shauk se khaya jata hai.",
+    "keywords": [
+      "traditional khoya sweet cooking in desi ghee",
+      "historic Kot Diji fort exterior view",
+      "Indus Valley civilization ruins landscape",
+      "pakistani traditional mithai plating"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      41340151,
+      37617738,
+      39931502,
+      40992682
+    ],
+    "video_path": "output/zaiqa/20261208T221533Z-c7b1e5ab/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261208T221533Z-c7b1e5ab/thumbnail.jpg",
+    "duration_seconds": 20.96,
+    "created_at": "2026-12-08T22:17:54.111521+00:00",
+    "status": "generated"
   }
 ]
