@@ -1643,5 +1643,39 @@
     "duration_seconds": 20.33,
     "created_at": "2026-12-06T22:02:41.518406+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261208T034252Z-cbff9e82",
+    "topic": "How to use iPhone's built-in Back Tap feature to instantly trigger your favorite shortcuts like taking a screenshot with a double tap on the back of your phone without opening the Control Center.",
+    "title": "iPhone Back Tap Feature: Take Screenshots Instantly Without Buttons",
+    "description": "Learn how to use the iPhone Back Tap feature to instantly take screenshots with a double tap on the back of your phone.",
+    "tags": [
+      "iPhone Back Tap",
+      "iPhone tricks",
+      "tech tips",
+      "productivity hacks",
+      "phone tricks for beginners",
+      "iOS shortcuts"
+    ],
+    "script": "Take screenshots on your iPhone instantly with just a double tap on the back of your phone. Open Settings, tap Accessibility, and select Touch. Scroll down, choose Back Tap, and select Double Tap. Pick Screenshot from the list, and now tapping your phone's back takes a screenshot instantly.",
+    "keywords": [
+      "finger double tapping back of iphone",
+      "iphone settings accessibility touch menu",
+      "scrolling down to back tap option",
+      "selecting screenshot from shortcut list"
+    ],
+    "hook_style": "story",
+    "voice": "en-US-AriaNeural",
+    "clip_ids": [
+      7505113,
+      6964797,
+      7967298,
+      41134666
+    ],
+    "video_path": "output/20261208T034252Z-cbff9e82/final.mp4",
+    "thumbnail_path": "output/20261208T034252Z-cbff9e82/thumbnail.jpg",
+    "duration_seconds": 20.28,
+    "created_at": "2026-12-08T03:44:49.667277+00:00",
+    "status": "generated"
   }
 ]
