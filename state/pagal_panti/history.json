@@ -915,5 +915,34 @@
     "duration_seconds": 22.3,
     "created_at": "2026-12-06T23:13:29.848926+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261208T053649Z-cc81ccfd",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka id card dekh kar sochein ke is tasveer mein aap kisi international criminal agency ke most wanted fugitive lag rahe hain lekin school walon ne fir bhi aapko pass kardiya tha.",
+    "title": "Purana School ID Card aur Most Wanted Fugitive wali galat fehmi",
+    "description": "Raat ko purana school ID card dekh kar lagta hai ke hum international criminal hain, phir bhi school ne pass kar diya.",
+    "tags": [
+      "pakistani comedy",
+      "school id card",
+      "relatable humor",
+      "desi jokes",
+      "funny sketches"
+    ],
+    "script": "Raat ko almari ki safai karte waqt apna purana school ID card mil gaya. Tasveer mein chehra aisa behtereen tha ke lag raha tha main kisi international criminal agency ka most wanted fugitive hoon. Phir bhi yehi soch kar dil ko tasalli di ke school walon ne itni khatarnak shakal ke bawajood mujhe pass kar diya tha.",
+    "narration_script": "رات کو الماری کی صفائی کرتے وقت اچانک اپنا پرانا اسکول کا آئی ڈی کارڈ ہاتھ لگ گیا۔ اس تصویر میں میرا چہرہ دیکھ کر ایسا لگا جیسے میں کسی انٹرنیشنل کرمنل ایجنسی کا موسٹ وانٹڈ مجرم ہوں، جسے دنیا بھر کی پولیس ڈھونڈ رہی ہے۔ یہ منظر دیکھ کر میں سوچنے پر مجبور ہوگیا کہ اسکول انتظامیہ کا دل کتنا بڑا تھا، جنہوں نے اس خطرناک حلیے اور شکی شکل کے باوجود مجھے پاس کرنے کا خطرہ مول لے ہی لیا۔",
+    "keywords": [
+      "character sprinting through neon obstacle course gameplay",
+      "avatar collecting glowing gold coins gameplay",
+      "character jumping high over glowing barriers gameplay",
+      "runner shifting lanes to dodge walls gameplay"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261208T053649Z-cc81ccfd/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261208T053649Z-cc81ccfd/thumbnail.jpg",
+    "duration_seconds": 23.98,
+    "created_at": "2026-12-08T05:37:55.708179+00:00",
+    "status": "generated"
   }
 ]
