@@ -1677,5 +1677,39 @@
     "duration_seconds": 20.28,
     "created_at": "2026-12-08T03:44:49.667277+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261209T005400Z-8874a1a8",
+    "topic": "How to use iPhone's built-in Focus Mode to automatically silence non-urgent notifications and hide distracting work apps when you arrive at a specific location without downloading extra apps.",
+    "title": "Focus Mode Location Automation: Silence Alerts Automatically",
+    "description": "Learn how to use iPhone Focus Mode to automatically silence notifications and hide work apps based on your location without extra downloads.",
+    "tags": [
+      "Focus Mode",
+      "iPhone productivity",
+      "automation",
+      "tech tips",
+      "beginner iPhone guide",
+      "silence notifications"
+    ],
+    "script": "Want your iPhone to automatically silence notifications and hide work apps the exact second you arrive at the office? Open your Settings, tap Focus, and create a new Work profile. Scroll down to Add Schedule, select Location, and drop your work pin. Now, your phone changes automatically without downloading any extra apps.",
+    "keywords": [
+      "finger tapping Settings app on iPhone screen",
+      "tapping Focus and creating a new Work profile",
+      "selecting Location and dropping pin on map",
+      "iPhone home screen showing hidden work apps"
+    ],
+    "hook_style": "question",
+    "voice": "en-US-GuyNeural",
+    "clip_ids": [
+      6586070,
+      35332005,
+      8828773,
+      6375859
+    ],
+    "video_path": "output/20261209T005400Z-8874a1a8/final.mp4",
+    "thumbnail_path": "output/20261209T005400Z-8874a1a8/thumbnail.jpg",
+    "duration_seconds": 20.81,
+    "created_at": "2026-12-09T00:55:56.884931+00:00",
+    "status": "generated"
   }
 ]
