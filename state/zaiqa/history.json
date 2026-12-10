@@ -1117,5 +1117,40 @@
     "duration_seconds": 20.96,
     "created_at": "2026-12-08T22:17:54.111521+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261210T012012Z-be372247",
+    "topic": "Vehari ka traditional 'Sohan Halwa' ko desi ghee, doodh aur wheat sprouts se bananey ka riwayati tareeqa aur iski is qadeem z زرi shahar ki purani meethi riwayat se jurhi kahani",
+    "title": "Vehari ka Sohan Halwa - Riwayati Tareeqa",
+    "description": "Vehari ke traditional Sohan Halwa ko desi ghee, doodh aur wheat sprouts se bananey ka riwayati tareeqa aur iski kahani dekhiye.",
+    "tags": [
+      "Vehari Sohan Halwa",
+      "Pakistani regional foods",
+      "desi ghee halwa recipe",
+      "wheat sprouts halwa",
+      "local food traditions Pakistan",
+      "traditional sweet recipe"
+    ],
+    "script": "Vehari ka riwayati Sohan Halwa desi ghee, khalis doodh aur ankurit gehun yani wheat sprouts se tayyar hota hai. Is meethi riwayat ki shuruwat sadiyon pehleis z زرi shahar mein hui thi. Halway ko ghanto halki aanch par paka kar yeh khas gehra rang aur lazeez zaiqa hasil kiya jata hai jo aaj bhi maqbool hai.",
+    "narration_script": "Vehari ka riwayati Sohan Halwa desi ghee, khalis doodh aur ankurit gehun yani wheat sprouts se tayyar hota hai. Is meethi riwayat ki shuruwat sadiyon pehle is z زرi shahar mein hui thi. Local qadeem ravayaat ke mutabiq, is halway ko ghanto halki aanch par paka kar yeh khas gehra rang aur lazeez zaiqa hasil kiya jata hai jo aaj bhi is ilaqay ki pehchan hai aur log ise bohat shauq se khate hain.",
+    "keywords": [
+      "pot of boiling milk",
+      "wheat sprouts preparation",
+      "stirring halwa in ghee",
+      "traditional sweet pieces"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      37025728,
+      34735443,
+      38008313,
+      8848958
+    ],
+    "video_path": "output/zaiqa/20261210T012012Z-be372247/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261210T012012Z-be372247/thumbnail.jpg",
+    "duration_seconds": 20.96,
+    "created_at": "2026-12-10T01:22:21.670012+00:00",
+    "status": "generated"
   }
 ]
