@@ -973,5 +973,35 @@
     "duration_seconds": 24.38,
     "created_at": "2026-12-09T02:28:43.662348+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261210T064418Z-7d40f8b2",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka sweater pehan kar dekhein aur wo achanak chhota ho chuka ho, aur aapko aisi feeling aaye ke aap kisi funny magic trick ka shikaar ho gaye hain jismein aapka sharir bada ho gaya hai aur kapra chhota.",
+    "title": "Purana School Sweater Aur Magic Trick: Jab Kapra Chhota Ho Jaye",
+    "description": "Ek mazedar aur relatable desi kisse mein dekhein jab raat ko purana school sweater pehnne par achanak wo chhota lagne lagta hai.",
+    "tags": [
+      "desi comedy",
+      "pakistani comedy",
+      "school sweater",
+      "relatable humor",
+      "funny sketches",
+      "everyday life"
+    ],
+    "script": "Raat ke sannate mein jab maine apna class eighth ka navy blue school sweater pehna, toh meri saans ruk gayi! Ye kya, baazu adhe reh gaye aur pet bahar aa gaya? Mujhe laga main kisi ajeeb magic trick ka shikaar ho gaya hoon jismein mera sharir bada ho gaya hai aur kapra chhota!",
+    "narration_script": "Raat ke sannate mein jab maine apna class eighth ka navy blue school sweater pehna, toh meri saans bilkul ruk gayi! Ye kya maajra hai, baazu adhe reh gaye aur pet bahar aa gaya hai? Mujhe foran aisi feeling aane lagi ke main kisi ajeeb aur funny magic trick ka shikaar ho gaya hoon, jismein mera asal sharir toh achanak bohot bada ho gaya hai aur bechara ye purana kapra chhota ho gaya hai!",
+    "keywords": [
+      "vertical endless runner game character collecting coins gameplay",
+      "mobile arcade runner game jumping over obstacles gameplay",
+      "fast paced runner game side lane shifting gameplay",
+      "endless runner game character high speed sprinting gameplay"
+    ],
+    "hook_style": "top_3",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261210T064418Z-7d40f8b2/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261210T064418Z-7d40f8b2/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-10T06:45:22.038404+00:00",
+    "status": "generated"
   }
 ]
