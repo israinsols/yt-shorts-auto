@@ -1711,5 +1711,39 @@
     "duration_seconds": 20.81,
     "created_at": "2026-12-09T00:55:56.884931+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261210T051014Z-937803a5",
+    "topic": "How to use iPhone's built-in Passcode Access restriction feature in Screen Time to lock specific sensitive apps behind a Face ID barrier without downloading third-party locker apps.",
+    "title": "Lock Any iPhone App With Passcode Access Using Screen Time",
+    "description": "Learn how to use iPhone Screen Time Passcode Access to secure sensitive apps behind Face ID without downloading third-party locker apps.",
+    "tags": [
+      "iPhone Screen Time",
+      "lock iPhone apps",
+      "Passcode Access iPhone",
+      "secure apps Face ID",
+      "iPhone privacy tricks",
+      "tech tips for beginners"
+    ],
+    "script": "You can lock any sensitive iPhone app behind a Face ID barrier without downloading third-party locker apps by using built-in settings. Open the Settings app and tap Screen Time. Next, select App Limits, add a limit for the specific app you want to protect, and enable Block at End of Limit with a separate passcode.",
+    "keywords": [
+      "settings app icon on iphone home screen",
+      "tapping screen time menu in iphone settings",
+      "selecting app limits inside screen time",
+      "locked app screen showing face id prompt"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "en-GB-SoniaNeural",
+    "clip_ids": [
+      5082034,
+      7310864,
+      37021581,
+      6980602
+    ],
+    "video_path": "output/20261210T051014Z-937803a5/final.mp4",
+    "thumbnail_path": "output/20261210T051014Z-937803a5/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-10T05:13:32.536936+00:00",
+    "status": "generated"
   }
 ]
