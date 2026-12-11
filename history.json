@@ -1745,5 +1745,38 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-10T05:13:32.536936+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261211T071350Z-8ef7cbfc",
+    "topic": "How to use iPhone's built-in Built-in Web Page Reader mode in Safari to instantly strip away ads and clutter for a clean reading view without downloading extra apps.",
+    "title": "Safari Reader Mode: Instantly Strip Ads on iPhone",
+    "description": "Learn how to use iPhone's built-in Reader mode in Safari to instantly remove ads and clutter for a clean reading view.",
+    "tags": [
+      "Safari Reader mode",
+      "iPhone tech tips",
+      "remove ads on iPhone",
+      "Safari productivity hacks",
+      "beginner iPhone tutorial"
+    ],
+    "script": "Did you know you can read any article on your iPhone without downloading extra apps? Open Safari and go to your favorite news site or blog. Tap the small a-A icon on the left side of the address bar. Select Show Reader, and watch all ads and clutter instantly disappear into a clean, distraction-free reading view.",
+    "keywords": [
+      "person tapping Safari app icon on iPhone screen",
+      "close up of iPhone address bar showing the a-A icon",
+      "finger tapping Show Reader option in Safari menu",
+      "clean webpage with ads removed displayed on iPhone"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "en-GB-RyanNeural",
+    "clip_ids": [
+      7580285,
+      39369592,
+      4769627,
+      6278834
+    ],
+    "video_path": "output/20261211T071350Z-8ef7cbfc/final.mp4",
+    "thumbnail_path": "output/20261211T071350Z-8ef7cbfc/thumbnail.jpg",
+    "duration_seconds": 20.4,
+    "created_at": "2026-12-11T07:15:44.574142+00:00",
+    "status": "generated"
   }
 ]
