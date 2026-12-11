@@ -1152,5 +1152,41 @@
     "duration_seconds": 20.96,
     "created_at": "2026-12-10T01:22:21.670012+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261211T041233Z-06930b6e",
+    "topic": "Bahawalpur ka traditional 'Murgh Cholay' ko desi ghee aur lambi aanch par mitti ki handi mein banane ka tareeqa aur iski Riyasat-e-Bahawalpur ke royal kitchens ki purani riwayat",
+    "title": "Bahawalpur ke Asli Murgh Cholay: Mitti ki Handi aur Desi Ghee ki Purani Kahani",
+    "description": "Janiye Bahawalpur ke traditional Murgh Cholay mitti ki handi mein desi ghee aur lambi aanch par banane ka tareeqa, aur iski Riyasat-e-Bahawalpur ki purani riwayat.",
+    "tags": [
+      "Bahawalpur Murgh Cholay",
+      "Desi Ghee Murgh Cholay",
+      "Mitti ki Handi Recipes",
+      "Pakistani Regional Foods",
+      "Riyasat e Bahawalpur Food",
+      "Traditional Pakistani Breakfast",
+      "Authentic Cholay Recipe"
+    ],
+    "script": "Bahawalpur ke asli Murgh Cholay banane ka tareeqa ye hai ke desi murghi aur safed cholay mitti ki handi mein daalein. Ismein desi ghee shamil karke lambi aanch par pakayen. Local riwayat ke mutabiq, Riyasat-e-Bahawalpur ke royal kitchens mein yehi slow cooking ka tareeqa istemal hota tha, jo is dish ko behad lajawab aur rich banata hai.",
+    "narration_script": "Bahawalpur ke asli Murgh Cholay tayyar karne ka ye riwayati tareeqa hai jis mein sab se pehle desi murghi aur bhigoye huwe safed cholay mitti ki khubsurat handi mein daale jate hain. Iske baad ismein khalis desi ghee shamil karke isko lambi aur halki aanch par dheere dheere pakaya jata hai. Ilagayi riwayat ke mutabiq, purane waqton mein Riyasat-e-Bahawalpur ke shahi bawarchi khanon mein khana isi slow cooking ke andaz se banaya jata tha, jo iska asal zaika aur khushboo barqarar rakhta hai.",
+    "keywords": [
+      "clay pot cooking over slow fire",
+      "adding fresh desi ghee to curry",
+      "traditional pakistani chicken chana",
+      "serving hot murgh cholay in bowl"
+    ],
+    "hook_style": "top_3",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      41295467,
+      32637017,
+      35448532,
+      14009936
+    ],
+    "video_path": "output/zaiqa/20261211T041233Z-06930b6e/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261211T041233Z-06930b6e/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-11T04:14:12.235289+00:00",
+    "status": "generated"
   }
 ]
