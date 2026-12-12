@@ -1003,5 +1003,35 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-10T06:45:22.038404+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261212T084123Z-96fc4202",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka report card khol kar dekhein aur usme apne bachpan ke wo number aur teacher ke remarks parhein jise dekh kar aapko lage ke aapne school mein education nahi balki comedy show chalaya tha.",
+    "title": "Purana report card aur bachpan ki comedy, jab raat ko apna purana school ka report card khol kar dekhein",
+    "description": "Raat ke waqt purana school ka report card khol kar dekhna aur bachpan ke funny numbers par hansna.",
+    "tags": [
+      "school report card",
+      "pakistani comedy",
+      "bachpan ki yaadain",
+      "desi funny moments",
+      "relatable comedy",
+      "student life"
+    ],
+    "script": "Raat ke do baje jab maine apna purana school ka report card khola, toh laga padhai nahi koistand-up comedy show chal raha tha. Maths mein tees number aur teacher ka remark tha, 'Yeh class mein kam aur stage par zyada hota hai.' Ab samajh aya ke hum student nahi, pure entertainer thay bachpan se.",
+    "narration_script": "رات کے دو بجے جب میں نے اپنا پرانا اسکول کا رپورٹ کارڈ کھولا، تو ایسا لگا جیسے ہم نے پڑھائی نہیں بلکہ کوئی باقاعدہ کامیڈی شو چلایا تھا۔ ریاضی میں تیس نمبر اور ساتھ میں استاد محترم کا سنہری ریمارک درج تھا کہ یہ طالب علم کلاس میں کم اور اسٹیج پر زیادہ پرفارم کرتا ہے۔ تب جا کر ہم پر یہ راز کھلا کہ ہم کوئی عام طالبعلم نہیں بلکہ بچپن سے ہی ایک مکمل اینٹرٹینر اور کامیڈین تھے۔",
+    "keywords": [
+      "character collecting coins gameplay",
+      "character jumping over obstacles gameplay",
+      "character shifting lanes gameplay",
+      "character sprinting fast gameplay"
+    ],
+    "hook_style": "story",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261212T084123Z-96fc4202/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261212T084123Z-96fc4202/thumbnail.jpg",
+    "duration_seconds": 24.46,
+    "created_at": "2026-12-12T08:42:40.826566+00:00",
+    "status": "generated"
   }
 ]
