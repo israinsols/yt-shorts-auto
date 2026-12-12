@@ -1778,5 +1778,38 @@
     "duration_seconds": 20.4,
     "created_at": "2026-12-11T07:15:44.574142+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261212T071012Z-3e666f37",
+    "topic": "How to use iPhone's built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Built-in Silence Unknown Callers feature to automatically send numbers not in your contacts straight to voicemail without downloading extra apps.",
+    "title": "Silence Unknown Callers iPhone: Automatically Send Spammers to Voicemail",
+    "description": "Learn how to use the built-in Silence Unknown Callers feature on your iPhone to automatically send numbers not in your contacts straight to voicemail.",
+    "tags": [
+      "Silence Unknown Callers",
+      "iPhone tricks",
+      "stop spam calls iPhone",
+      "iPhone settings",
+      "beginner tech tips"
+    ],
+    "script": "Stop spam calls instantly by sending unknown numbers straight to voicemail using your iPhone's built-in feature. First, open the Settings app and tap Phone. Next, scroll down and select Silence Unknown Callers. Finally, turn the toggle on. Now, any number not in your contacts goes directly to voicemail without even ringing your phone.",
+    "keywords": [
+      "person tapping Settings app on home screen",
+      "finger selecting Phone menu in settings list",
+      "user toggling Silence Unknown Callers switch to green",
+      "phone screen displaying incoming call going straight to voicemail"
+    ],
+    "hook_style": "top_3",
+    "voice": "en-US-AriaNeural",
+    "clip_ids": [
+      8802320,
+      32276633,
+      9558751,
+      6265853
+    ],
+    "video_path": "output/20261212T071012Z-3e666f37/final.mp4",
+    "thumbnail_path": "output/20261212T071012Z-3e666f37/thumbnail.jpg",
+    "duration_seconds": 23.78,
+    "created_at": "2026-12-12T07:11:24.816123+00:00",
+    "status": "generated"
   }
 ]
