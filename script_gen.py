@@ -249,8 +249,10 @@ def generate_script(
     prompt = (
         f"{prompt_subject} about this topic: "
         f"{topic!r}. Niche: {config.get('niche', '')!r}. "
-        f"{language_instructions}Return only a JSON object with exactly these fields: "
-        f"{fields}. Each keyword must describe a distinct, "
+        f"{language_instructions}"
+        "Return only a valid JSON object. Do not omit any field, and do not add extra fields. "
+        f"Exactly these fields are required: {fields}. "
+        "Each keyword must describe a distinct, "
         "specific visual for its corresponding consecutive quarter of the script. Use "
         "concrete subjects and actions from the narration; avoid generic browser, laptop, "
         f"or typing footage unless that is what the current scene actually describes. "
@@ -262,11 +264,18 @@ def generate_script(
         "and take about 20-25 seconds when read aloud. "
         "Make it sound natural when spoken aloud. Do not include stage directions."
     )
-    for attempt in range(3):
+    for attempt in range(5):
         result = _generate_json(prompt, config, api_key)
         if not isinstance(result, dict):
             break
         corrections = []
+        if roman_urdu and (
+            not isinstance(result.get("narration_script"), str)
+            or not result["narration_script"].strip()
+        ):
+            corrections.append(
+                "add a non-empty narration_script in Urdu script with 72-90 words"
+            )
         script = result.get("script")
         if isinstance(script, str):
             word_count = len(script.split())
@@ -288,7 +297,7 @@ def generate_script(
                 corrections.append(
                     f"hook_style was {hook_style!r}, but must be {preferred_hook_style!r}"
                 )
-        if not corrections or attempt == 2:
+        if not corrections or attempt == 4:
             break
         prompt += (
             "\nCorrection: The previous draft did not meet these requirements: "
