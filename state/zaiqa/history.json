@@ -1256,5 +1256,43 @@
     "duration_seconds": 20.98,
     "created_at": "2026-12-14T12:57:49.609439+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261214T132752Z-c7887cd1",
+    "topic": "Ormara ki traditional dish 'Machli Ka Salan' ko local samundari machli aur dadi ke purane masalon ke sath mitti ki handi mein banane ka tareeqa aur iski Makran coast ke qadeem mahigiron ki purani riwayat",
+    "title": "Machli Ka Salan: Ormara Coast Ki Riwayati Recipe",
+    "description": "Makran coast ke purane mahigiron ki riwayat ke mutabiq mitti ki handi mein Machli Ka Salan banane ka tareeqa seekhein.",
+    "tags": [
+      "Machli Ka Salan",
+      "Ormara traditional food",
+      "Pakistani regional foods",
+      "Makran coast recipe",
+      "mitti ki handi fish curry",
+      "local fish curry Pakistan"
+    ],
+    "script": "Makran coast ke qadeem mahigiron ki riwayat hai ke Ormara mein local samundari machli ko dadi ke purane masalon ke sath mitti ki handi mein pakane se asli zaiqa milta hai. Yeh tareeqa sadiyon se chala aa raha hai. Halanki iski exact tareekh ka record nahi, magar yehi local cooking style yahan ki pehchan hai.",
+    "narration_script": "Makran coast ke qadeem mahigiron ki purani riwayat ke mutabiq, Ormara ki ye khas dish yani Machli Ka Salan banane ka andaz behad munfarid hai. Log samajhte hain ke yeh recipe sadiyon purani badshahat se aayi hai, magar haqeeqat yeh hai ke yeh yahan ke maqami mahigiron ki sadiyon purani gharelu riwayat aur dadi ke purane masalon ka nateeja hai. Is lajawab salan ko banane ke liye sab se pehle local samundari machli li jati hai, phir ise mitti ki handi mein khalis masalon ke sath paka kar tayyar kiya jata hai, jis se iska asli aur sacha zaiqa samne aata hai.",
+    "keywords": [
+      "coastal fishing boats Pakistan",
+      "traditional clay pot cooking",
+      "raw local sea fish",
+      "spices in clay bowl"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      12135894,
+      34803490,
+      16668207,
+      37336761
+    ],
+    "video_path": "output/zaiqa/20261214T132752Z-c7887cd1/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261214T132752Z-c7887cd1/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-12-14T13:29:32.848245+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "CYjyNlzy7uw"
   }
 ]
