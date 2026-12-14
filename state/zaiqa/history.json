@@ -1188,5 +1188,39 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-11T04:14:12.235289+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261214T022212Z-2d01448d",
+    "topic": "Kotli Loharan (Sialkot) ka traditional 'Dora' ya local gur-based sweet snack ko desi ghee aur local gannay ke ras se banane ka riwayati tareeqa aur iski wahan ki qadeem metalwork aur rural heritage ki kahani",
+    "title": "Kotli Loharan ka Dora gur - Riwayati gur aur metalwork ki kahani",
+    "description": "Kotli Loharan ke riwayati Dora gur ko desi ghee aur gannay ke ras se banane ka tareeqa aur wahan ki qadeem metalwork heritage ki kahani.",
+    "tags": [
+      "Kotli Loharan Dora",
+      "Pakistani regional foods",
+      "desi ghee gur",
+      "Sialkot heritage",
+      "traditional gur recipe"
+    ],
+    "script": "Kotli Loharan ka riwayati Dora gur desi ghee aur khalis gannay ke ras se tayyar hota hai. Sialkot ki is qadeem zameen par loharon ka metalwork aur gur banane ki yeh riwayat sadiyon purani hai. Pehle gannay ka ras pakaya jata hai, phir desi ghee milakar ise mazedaar Dora ki shakal di jati hai.",
+    "narration_script": "Kotli Loharan ka riwayati Dora gur asal mein khalis gannay ke ras aur desi ghee se tayyar kiya jata hai. Sialkot ka yeh ilaqa apne qadeem metalwork aur dastkari ke sath sath is lazeez riwayati meethay ke liye bhi mashhoor hai. Isko banane ke liye sab se pehle taaza gannay ke ras ko bari karahi mein paka kar gaur banaya jata hai, aur phir is mein desi ghee shamil kar ke iski khas Dora shape banai jati hai, jo yahan ki sadiyon purani pehchan hai.",
+    "keywords": [
+      "fresh sugarcane juice boiling in iron pan",
+      "traditional metal blacksmith workshop Sialkot",
+      "pouring desi ghee into hot boiling gur",
+      "handmade traditional Dora sweet snack pieces"
+    ],
+    "hook_style": "story",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      37219155,
+      38121206,
+      12920457,
+      35409972
+    ],
+    "video_path": "output/zaiqa/20261214T022212Z-2d01448d/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261214T022212Z-2d01448d/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-14T02:24:08.438205+00:00",
+    "status": "generated"
   }
 ]
