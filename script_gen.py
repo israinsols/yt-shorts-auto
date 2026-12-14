@@ -156,7 +156,7 @@ def generate_script(
                     "easy Roman Urdu using Latin letters; do not use Urdu script. The script "
                     "must be 45-60 spoken words. Also provide narration_script with the same "
                     "meaning and sequence in natural Urdu script, suitable for a male Urdu "
-                    "voice, in 72-90 words so it fills a natural 20-25 second narration. "
+                    "voice, in 90-110 words so it fills a natural 20-25 second narration. "
                     "Keep every visual keyword in concise English "
                     "and describe original endless-runner game actions suitable for portrait "
                     "footage, not people holding controllers or clips from named games. Make the "
@@ -173,7 +173,7 @@ def generate_script(
                     "easy Roman Urdu using Latin letters; do not use Urdu script. The script "
                     "must be 45-60 spoken words. Also provide narration_script with the same "
                     "meaning and sequence in natural Urdu script, suitable for an Urdu voice, "
-                    "in 72-90 words so it fills a natural 20-25 second narration. "
+                    "in 90-110 words so it fills a natural 20-25 second narration. "
                     "Keep every visual keyword in concise English for "
                     "stock-footage search. Make the sketch original, lighthearted, and "
                     "relatable, with a clear setup, quick escalation, and punchline. Do not "
@@ -186,7 +186,7 @@ def generate_script(
                 "Write title, description, tags, and the on-screen script in natural, easy "
                 "Roman Urdu using Latin letters; do not use Urdu script. The script must be "
                 "45-60 spoken words. Also provide narration_script with the same meaning and "
-                "sequence in natural Urdu script, suitable for an Urdu voice, in 72-90 words "
+                "sequence in natural Urdu script, suitable for an Urdu voice, in 90-110 words "
                 "so it fills a natural 20-25 second narration. "
                 "Keep every visual keyword in concise English for stock-footage search. "
                 "Avoid unsupported claims and clearly distinguish local tradition from "
@@ -260,7 +260,7 @@ def generate_script(
         f"The required hook_style value is exactly {preferred_hook_style!r}; set it to "
         f"that exact value, not another style. {creative_guidance}"
         "The on-screen script must be 45-60 spoken words and take about 20-25 seconds. "
-        "For Roman Urdu profiles, the Urdu narration_script must be 72-90 spoken words "
+        "For Roman Urdu profiles, the Urdu narration_script must be 90-110 spoken words "
         "and take about 20-25 seconds when read aloud. "
         "Make it sound natural when spoken aloud. Do not include stage directions."
     )
@@ -274,7 +274,7 @@ def generate_script(
             or not result["narration_script"].strip()
         ):
             corrections.append(
-                "add a non-empty narration_script in Urdu script with 72-90 words"
+                "add a non-empty narration_script in Urdu script with 90-110 words"
             )
         script = result.get("script")
         if isinstance(script, str):
@@ -286,10 +286,10 @@ def generate_script(
         narration_script = result.get("narration_script")
         if roman_urdu and isinstance(narration_script, str):
             narration_word_count = len(narration_script.split())
-            if not 72 <= narration_word_count <= 90:
+            if not 90 <= narration_word_count <= 110:
                 corrections.append(
                     "the Urdu narration_script had "
-                    f"{narration_word_count} words, but must have 72-90"
+                    f"{narration_word_count} words, but must have 90-110"
                 )
         hook_style = result.get("hook_style")
         if isinstance(hook_style, str) and hook_style in HOOK_STYLES:
@@ -317,9 +317,9 @@ def generate_script(
             "Gemini script JSON must contain a non-empty Urdu narration_script for "
             "the Roman Urdu channel."
         )
-    if roman_urdu and not 72 <= len(result["narration_script"].split()) <= 90:
+    if roman_urdu and not 90 <= len(result["narration_script"].split()) <= 110:
         raise RuntimeError(
-            "Gemini Urdu narration_script must contain 72-90 spoken words."
+            "Gemini Urdu narration_script must contain 90-110 spoken words."
         )
     if not all(
         isinstance(result[key], str) and result[key].strip()
