@@ -1033,5 +1033,34 @@
     "duration_seconds": 24.46,
     "created_at": "2026-12-12T08:42:40.826566+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261214T070029Z-3075f3a0",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka notebook nikal kar uske akhri safhe par bani hui wo random ajeeb o ghareeb aliens aur tank ki drawings dekhein, aur aapko lage ke aap bachpan mein koi secret scientist the jo duniya bachane ki bajaye sirf class mein time pass kar rahe the.",
+    "title": "Purana School Notebook Aur Secret Scientist Moment",
+    "description": "Rat ko purani notebook kholi toh ajeeb aliens ki drawings dekh kar laga ke bachpan mein hum scientist thay.",
+    "tags": [
+      "desi comedy",
+      "school memories",
+      "pakistani moments",
+      "funny notebooks",
+      "childhood drawings"
+    ],
+    "script": "Rat ko purani school notebook kholi, toh akhri safhe par ajeeb aliens aur tank ki drawings nazar ayin. Kasam se, woh dekh kar laga ke hum bachpan mein koi secret scientist thay jo duniya bachane ki bajaye sirf class mein time pass kar rahe thay. Physics ki teacher chillati rahi aur hum Mars ke rockets design karte rahe.",
+    "narration_script": "Rat ke waqt jab achanak purana school ka notebook hath lagta hai aur uske akhri safhe par nazar jati hai, toh ajeeb o ghareeb aliens aur tank ki drawings dekh kar ek alag hi ehsas hota hai. Sach batayen, woh sab dekh kar aisa lagta hai ke hum bachpan mein koi secret scientist thay, jo asal mein duniya bachane ki mission par thay lekin ghalti se sirf class mein time pass karte rahe. Physics madam lecture deti thin aur hum interplanetary rockets ke blueprints banate rehte thay.",
+    "keywords": [
+      "glowing coins endless runner gameplay",
+      "jumping over obstacle runner gameplay",
+      "shifting lanes endless runner gameplay",
+      "fast sprinting endless runner gameplay"
+    ],
+    "hook_style": "question",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261214T070029Z-3075f3a0/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261214T070029Z-3075f3a0/thumbnail.jpg",
+    "duration_seconds": 20.52,
+    "created_at": "2026-12-14T07:01:30.536484+00:00",
+    "status": "generated"
   }
 ]
