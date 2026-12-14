@@ -1062,5 +1062,38 @@
     "duration_seconds": 20.52,
     "created_at": "2026-12-14T07:01:30.536484+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261214T133516Z-25aab532",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka sports day wala medal nikal kar dekhein aur usme apni 4th position dekh kar aisi over-acting karein jaise aapne Olympic gold medal jeet liya ho aur background mein koi epic victory music chal raha ho.",
+    "title": "Purana School Medal aur Bachpan ki Olympic wali Over-acting",
+    "description": "Jab raat ko akelepurana 4th position ka sports day medal mil jaye, toh over-acting to banti hai!",
+    "tags": [
+      "desi comedy",
+      "pakistani comedy",
+      "school days memories",
+      "funny shorts",
+      "relatable desi moments",
+      "sports day medal"
+    ],
+    "script": "Raat ke do baje jab almiari saaf karte hue achanak apna school ka purana sports day medal mil jaye. Isme likha hai fourth position, lekin dil keh raha hai ye Olympic ka gold medal hai! Uthao medal, lagao epic victory music, aur shuru karo wohi legendary dramatic slow-motion victory lap apne hi bedroom mein!",
+    "narration_script": "Aap ne aksar socha hoga ke bachpan ke wo purane medals sirf raddiyon mein phainkne ke kaam aate hain ya phir kisi kone mein dhool phankte rehte hain. Lekin haqeeqat yeh hai ke jab raat ke sannate mein aap apna wahi fourth position wala school ka sports day medal nikal kar dekhte hain, toh aapke andar ka chupa hua champion jag jata hai. Aap aisi zabardast aur lajawab over-acting shuru kar dete hain ke jaise aapne koi international Olympic gold medal jeet liya ho, aur dimag ke kisi kone mein ek dam cinematic epic victory background music bajne lagta hai!",
+    "keywords": [
+      "endless runner game character collecting gold coins gameplay",
+      "vertical mobile game character jumping over obstacle gameplay",
+      "mobile runner game character shifting lanes gameplay",
+      "endless runner game character sprinting fast to finish line gameplay"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261214T133516Z-25aab532/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261214T133516Z-25aab532/thumbnail.jpg",
+    "duration_seconds": 21.34,
+    "created_at": "2026-12-14T13:36:21.937824+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "m0S_usl65UA"
   }
 ]
