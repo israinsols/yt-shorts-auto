@@ -1294,5 +1294,43 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "CYjyNlzy7uw"
+  },
+  {
+    "id": "20261215T111646Z-370bbddd",
+    "topic": "Pasni ki traditional dish 'Balochi Fish Karahi' ko local fresh machli aur mitti ke bartan mein banane ka tareeqa aur iski Makran coast ke qadeem mahigiron ki purani riwayat",
+    "title": "Balochi Fish Karahi Recipe: Gwadar Coast Ki Asli Tradition",
+    "description": "Seekhiye Balochi Fish Karahi ko mitti ke bartan aur fresh machli ke sath banane ka tareeqa. Yeh Makran coast ke mahigiron ki purani riwayat par mabni regional recipe hai.",
+    "tags": [
+      "Balochi Fish Karahi",
+      "Balochi Food",
+      "Pakistani Regional Foods",
+      "Fish Karahi Recipe",
+      "Makran Coast Food",
+      "Traditional Cooking"
+    ],
+    "script": "Balochi Fish Karahi banana asan hai. Makran coast ke qadeem mahigir local fresh machli ko mitti ke bartan mein pakate hain. Pehle machli ko namak aur masalon ke sath tayaar karein. Phir ise mitti ki karahi mein halki aanch par pakaen. Is tarah tayar hoti hai yeh traditional dish, jo zabardast zaiqe aur qadeem riwayat ki pehchan hai.",
+    "narration_script": "Balochi Fish Karahi banana behtareen aur asan tareeqa hai. Makran coast ke qadeem mahigiron ki riwayat ke mutabiq, wahan ke log hamesha local fresh machli ko mitti ke bartan mein pakate hain. Is recipe ko banane ke liye sab se pehle taza machli ko maqamami masalon aur namak ke sath achi tarah tayaar kiya jata hai. Phir is tayaar shuda machli ko mitti ki karahi mein rakh kar halki aanch par pakaya jata hai. Mitti ke bartan ki wajah se iska zaiqa bilkul mukhtalif aur lajawab hota hai, jo is ilaqe ki qadeem khane ki riwayat ki asal pehchan hai.",
+    "keywords": [
+      "fresh fish market",
+      "clay pot cooking",
+      "adding spices to fish",
+      "traditional fish karahi"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      8351703,
+      36126562,
+      7592536,
+      34991693
+    ],
+    "video_path": "output/zaiqa/20261215T111646Z-370bbddd/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261215T111646Z-370bbddd/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-12-15T11:18:27.864786+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "w0gdCzqn4UE"
   }
 ]
