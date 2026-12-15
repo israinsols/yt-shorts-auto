@@ -1881,5 +1881,41 @@
     "status": "uploaded",
     "thumbnail_status": "uploaded",
     "youtube_video_id": "isBu3ugghp8"
+  },
+  {
+    "id": "20261215T111433Z-041a07e8",
+    "topic": "How to use Android's built-in Quick Settings tile editor to instantly rearrange and add your most-used toggles like Flashlight or Battery Saver without digging through full system menus.",
+    "title": "Android Quick Settings Tile Editor: Instantly Customize Toggles",
+    "description": "Learn how to use Android's built-in Quick Settings tile editor to rearrange and add your most-used toggles like Flashlight without digging through menus.",
+    "tags": [
+      "Android Quick Settings",
+      "customize Android toggles",
+      "Android beginner tips",
+      "phone shortcuts",
+      "Android productivity hacks",
+      "Quick Settings tile editor"
+    ],
+    "script": "Stop digging through your phone settings just to turn on the flashlight. You can instantly rearrange your most used shortcuts using Android's built in Quick Settings tile editor. Swipe down twice from the top of your screen to fully open the panel. Tap the pencil edit icon, then simply drag your favorite toggles right to the top for instant access.",
+    "keywords": [
+      "smartphone screen swiping down twice",
+      "Android notification shade fully expanded",
+      "tapping the pencil edit icon",
+      "dragging a flashlight tile to the top"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "en-GB-RyanNeural",
+    "clip_ids": [
+      8819437,
+      11698130,
+      30317185,
+      36049395
+    ],
+    "video_path": "output/20261215T111433Z-041a07e8/final.mp4",
+    "thumbnail_path": "output/20261215T111433Z-041a07e8/thumbnail.jpg",
+    "duration_seconds": 21.17,
+    "created_at": "2026-12-15T11:15:44.730056+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "uploaded",
+    "youtube_video_id": "QXu4O1SVK-8"
   }
 ]
