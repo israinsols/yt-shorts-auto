@@ -1845,5 +1845,41 @@
     "duration_seconds": 20.98,
     "created_at": "2026-12-13T05:45:08.576787+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261215T110602Z-cb23c031",
+    "topic": "How to use Android's built-in App pinning feature to lock your phone to a single application so guests or children cannot browse your other apps or private data without your unlock PIN.",
+    "title": "App Pinning: How to Lock Your Android Phone to One App",
+    "description": "Learn how to use Android's built-in App pinning feature to keep your private data safe when handing your phone to kids or guests.",
+    "tags": [
+      "App pinning",
+      "Android privacy",
+      "lock phone to one app",
+      "Android tips",
+      "guest mode Android",
+      "phone security"
+    ],
+    "script": "Stop worrying about snooping when you hand over your phone. Use Android App Pinning to lock your screen to just one app. First, open your phone settings, search for App Pinning, and turn it on. Next, open your recent apps, tap the app icon, and select Pin. Now, nobody can exit without your unlock PIN.",
+    "keywords": [
+      "person handing smartphone to child",
+      "Android settings menu App Pinning toggle",
+      "recent apps screen tapping pin icon",
+      "locked screen requiring PIN to exit"
+    ],
+    "hook_style": "question",
+    "voice": "en-GB-SoniaNeural",
+    "clip_ids": [
+      9785862,
+      6115070,
+      8819432,
+      7646797
+    ],
+    "video_path": "output/20261215T110602Z-cb23c031/final.mp4",
+    "thumbnail_path": "output/20261215T110602Z-cb23c031/thumbnail.jpg",
+    "duration_seconds": 23.28,
+    "created_at": "2026-12-15T11:08:15.107164+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "uploaded",
+    "youtube_video_id": "isBu3ugghp8"
   }
 ]
