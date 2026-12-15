@@ -1917,5 +1917,41 @@
     "status": "uploaded",
     "thumbnail_status": "uploaded",
     "youtube_video_id": "QXu4O1SVK-8"
+  },
+  {
+    "id": "20261215T113559Z-9dce5373",
+    "topic": "How to use Android's built-in Magnifier tool in the accessibility settings to instantly zoom in on small text or fine print anywhere on your screen without downloading extra apps.",
+    "title": "Android Magnifier Tool: How to Zoom in on Small Text Instantly",
+    "description": "Learn how to use Android's built-in Magnifier tool in the accessibility settings to instantly zoom in on small text anywhere on your screen.",
+    "tags": [
+      "Android Magnifier tool",
+      "accessibility settings",
+      "zoom in on small text",
+      "phone tricks",
+      "beginner tech tips",
+      "Android productivity"
+    ],
+    "script": "Did you know you can instantly zoom in on any small text on your Android phone without downloading extra apps? Just open your phone settings, tap accessibility, and turn on the built-in magnifier tool. Now, you can easily read tiny fine print anywhere on your screen in seconds.",
+    "keywords": [
+      "Android phone screen showing tiny print",
+      "finger tapping accessibility settings menu",
+      "magnifier tool toggle switch turning on",
+      "screen zooming in on small text clearly"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "en-US-AriaNeural",
+    "clip_ids": [
+      7417201,
+      7694221,
+      8513465,
+      5981923
+    ],
+    "video_path": "output/20261215T113559Z-9dce5373/final.mp4",
+    "thumbnail_path": "output/20261215T113559Z-9dce5373/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-12-15T11:37:08.841458+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "uploaded",
+    "youtube_video_id": "R0Rn6G92cI4"
   }
 ]
