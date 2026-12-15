@@ -1095,5 +1095,37 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "m0S_usl65UA"
+  },
+  {
+    "id": "20261215T112230Z-3da5d498",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka math register khol kar dekhein aur usme algebra ke wo ajeeb x aur y variables dhundne ki koshish karein jise dekh kar aapko lage ke aapne kisi alien language ka code break kar liya hai aur ab NASA wale aapko foran call karne wale hain.",
+    "title": "Purana Math Register aur NASA ka Call",
+    "description": "Raat ko purana school ka math register khol kar algebra ke x aur y variables dekhna aur achanak NASA ki call ka intezar karna ek mazedaar desi situation hai.",
+    "tags": [
+      "pakistani comedy",
+      "school memories",
+      "algebra funny",
+      "desi sketches",
+      "relatable humor"
+    ],
+    "script": "Raat ko akele purana school ka math register khola. X aur Y variables dekh kar laga ke NASA wale abhi call karenge ke bhai alien language ka code break kar diya hai. Ab socho agar rocket launch kar diya, toh mummy se chappal padegi ya direct Nobel Prize milega? Samajh nahi aa raha.",
+    "narration_script": "Kya aapne kabhi raat ke sannaate mein apna purana school ka math register khol kar dekha hai? Wahan jab wo ajeeb x aur y variables nazar aate hain, toh achanak dil mein ek alag hi confidence jaag jata hai. Aadmi ko lagta hai ke usne kisi alien planet ka secret code break kar liya hai aur bas abhi NASA ka phone aane wala hai. Phir dimaag sochta hai ke agar sach mein rocket launch kar diya, toh pehle ammi ki chappal padegi ya seedha Nobel Prize milega? Ye rahasya algebra se bhi zyada mushkil hai.",
+    "keywords": [
+      "runner game character collecting glowing coins gameplay",
+      "runner game character jumping over neon obstacles gameplay",
+      "runner game character sliding under barrier gameplay",
+      "runner game character sprinting fast to finish line gameplay"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261215T112230Z-3da5d498/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261215T112230Z-3da5d498/thumbnail.jpg",
+    "duration_seconds": 22.56,
+    "created_at": "2026-12-15T11:24:03.805884+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "mL9ENOXRi28"
   }
 ]
