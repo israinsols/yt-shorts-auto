@@ -1989,5 +1989,41 @@
     "status": "uploaded",
     "thumbnail_status": "uploaded",
     "youtube_video_id": "QrpOgM6cEVI"
+  },
+  {
+    "id": "20261216T221621Z-c303246e",
+    "topic": "How to use Android's built-in Notification History feature to instantly recover accidentally dismissed notifications without downloading third-party recovery apps.",
+    "title": "Android Notification History: How to Recover Dismissed Alerts Instantly",
+    "description": "Learn how to use Android's built-in Notification History feature to instantly recover accidentally dismissed notifications without downloading third-party recovery apps.",
+    "tags": [
+      "Android Notification History",
+      "recover dismissed notifications",
+      "Android tips",
+      "phone tricks",
+      "productivity hacks",
+      "useful Android tools"
+    ],
+    "script": "You can instantly recover any accidentally dismissed notification on your Android phone without downloading any third party recovery apps. First, open your phone Settings and tap on Notifications. Next, select Advanced Settings, then tap Notification History and turn the main toggle switch on. From now on, every alert you clear will appear right here in this exact list.",
+    "keywords": [
+      "person swiping away a notification on an Android smartphone screen",
+      "finger tapping the Settings app icon on a phone home screen",
+      "user toggling the Notification History switch to the on position",
+      "finger scrolling through a chronological list of recent dismissed alerts"
+    ],
+    "hook_style": "story",
+    "voice": "en-GB-SoniaNeural",
+    "clip_ids": [
+      13801233,
+      7362700,
+      17808312,
+      15689201
+    ],
+    "video_path": "output/20261216T221621Z-c303246e/final.mp4",
+    "thumbnail_path": "output/20261216T221621Z-c303246e/thumbnail.jpg",
+    "duration_seconds": 23.98,
+    "created_at": "2026-12-16T22:19:06.249885+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "uploaded",
+    "youtube_video_id": "Q7O247AsM0Y"
   }
 ]
