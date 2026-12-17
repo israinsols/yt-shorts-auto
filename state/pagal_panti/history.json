@@ -1159,5 +1159,38 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "oSRzoIFiSaA"
+  },
+  {
+    "id": "20261217T210615Z-52a035d1",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka library card khol kar dekhein aur usme apni wo tasveer dekhein jismein aapke baal ajeeb se kharay thay, aur aapko lage ke aap kisi 90s ke horror movie ke poster boy lag rahe hain.",
+    "title": "Purana library card aur 90s ka horror poster",
+    "description": "Raat ke waqt purana school ka library card dekh kar apni ajeeb tasveer par hasi nikal gayi jo bilkul 90s ki horror movie jaisi lagti hai.",
+    "tags": [
+      "school memories",
+      "desi comedy",
+      "relatable pakistan",
+      "funny library card",
+      "90s horror",
+      "everyday humor"
+    ],
+    "script": "Raat ke do baje jab maine apna purana school ka library card khol kar dekha, toh meri ranh-khari hui tasveer dekh kar mujhe laga main kisi 90s ki horror movie ka poster boy hoon! Wo ajeeb se kharay baal aur darawni ankhon wala expression dekh kar bhai sach mein darr lag gaya. Ammi ko jagana hi parega!",
+    "narration_script": "رات کے دو بجے جب میں نے اپنا پرانا اسکول کا لائبریری کارڈ کھول کر دیکھا، تو میری اس پر بنی تصویر کو دیکھ کر ایسا لگا جیسے میں کسی پرانی نوے کی دہائی کی ہورر فلم کا ہیرو ہوں! اس تصویر میں میرے بال بالکل عجیب طرح سے اوپر کو اٹھے ہوئے تھے اور چہرہ ایسا تھا کہ اندھیرے میں خود کو دیکھ کر ڈر لگ جائے۔ اب حال یہ ہے کہ یہ خوفناک کارنامہ دیکھ کر امی کو فورا اٹھانا پڑے گا تاکہ وہ بتائیں کہ یہ بچپن کا معصوم بچہ تھا یا کسی ڈراؤنی فلم کا کوئی خطرناک اشتہار!",
+    "keywords": [
+      "endless runner character jumping over obstacles gameplay",
+      "runner collecting gold coins in subway gameplay",
+      "runner shifting lanes past barricades gameplay",
+      "character sprinting fast towards finish line gameplay"
+    ],
+    "hook_style": "story",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261217T210615Z-52a035d1/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261217T210615Z-52a035d1/thumbnail.jpg",
+    "duration_seconds": 23.98,
+    "created_at": "2026-12-17T21:07:49.338723+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "s8LV7aVDuQU"
   }
 ]
