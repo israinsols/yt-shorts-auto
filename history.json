@@ -2025,5 +2025,41 @@
     "status": "uploaded",
     "thumbnail_status": "uploaded",
     "youtube_video_id": "Q7O247AsM0Y"
+  },
+  {
+    "id": "20261217T191152Z-0a690e8e",
+    "topic": "How to use Android's built-in Screen Pinning feature to lock your phone to a single application so guests or children cannot browse your other apps or private data without your unlock PIN.",
+    "title": "Screen Pinning: How to Lock Your Android Phone to One App",
+    "description": "Learn how to use Android's Screen Pinning feature to securely lock your phone to a single application and protect your private data from guests or kids.",
+    "tags": [
+      "Screen Pinning",
+      "Android security",
+      "lock phone to one app",
+      "privacy tips",
+      "beginner tech help",
+      "Android hidden features"
+    ],
+    "script": "Want to let someone use your phone without them snooping through your private apps? Use Android Screen Pinning. First, open phone settings and search for screen pinning to turn it on. Next, open your recent apps menu, tap the app icon, and select Pin. Now your phone is securely locked to that single app until you enter your unlock PIN.",
+    "keywords": [
+      "person tapping settings menu on Android phone",
+      "scrolling down to find screen pinning option",
+      "tapping recent apps and selecting pin icon",
+      "entering lock screen PIN to unpin application"
+    ],
+    "hook_style": "question",
+    "voice": "en-GB-RyanNeural",
+    "clip_ids": [
+      35576687,
+      10374888,
+      9795078,
+      39500866
+    ],
+    "video_path": "output/20261217T191152Z-0a690e8e/final.mp4",
+    "thumbnail_path": "output/20261217T191152Z-0a690e8e/thumbnail.jpg",
+    "duration_seconds": 22.3,
+    "created_at": "2026-12-17T19:14:26.244492+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "uploaded",
+    "youtube_video_id": "kXxNGMMo_M0"
   }
 ]
