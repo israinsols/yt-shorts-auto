@@ -1332,5 +1332,43 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "w0gdCzqn4UE"
+  },
+  {
+    "id": "20261217T170745Z-c7190092",
+    "topic": "Pasni ki traditional dish 'Balochi Fish Curry' ko local fresh samundari machli aur dadi ke purane masalon ke sath mitti ki handi mein banane ka tareeqa aur iski Makran coast ke qadeem mahigiron ki purani riwayat",
+    "title": "Balochi Fish Curry Recipe: Makran Coast Ki Mitti Handi Style",
+    "description": "Ye video Balochi Fish Curry banane ka tareeqa batati hai jo Makran coast ke qadeem mahigiron ki riwayat hai. Aap seekhenge ke kaise local fresh samundari machli aur dadi ke purane masalon ko mitti ki handi mein banaya jata hai.",
+    "tags": [
+      "Balochi Fish Curry",
+      "Pakistani regional food",
+      "Balochistan cuisine",
+      "fish curry recipe",
+      "traditional Pakistani food",
+      "Makran coast seafood"
+    ],
+    "script": "Balochi Fish Curry banana behad asan hai. Sab se pehle fresh samundari machli ko dadi ke purane masalon mein achi tarah marinate karein. Phir ise mitti ki handi mein daal kar halki aanch par pakayein. Tayyar hone par yeh lajawab aur khushbudar traditional dish paish karein.",
+    "narration_script": "Balochi Fish Curry banana behad asan hai aur yeh Makran coast ki qadeem mahigiron ki purani riwayat ka ek lajawab hissa hai. Is tariqe mein sab se pehle local fresh samundari machli ko dadi ke purane masalon ke sath achi tarah marinate kiya jata hai taake zaiqa behad behtareen ho. Iske baad ise mitti ki handi mein daal kar traditional andaz mein halki aanch par pakaya jata hai jo iska asli aur rothta hua zaiqa barqarar rakhta hai. Jab ye khushbudar salan tayyar ho jaye to ise garam garam paish kiya jata hai.",
+    "keywords": [
+      "fresh sea fish",
+      "traditional spices mixing",
+      "clay pot cooking",
+      "cooked fish curry serving"
+    ],
+    "hook_style": "top_3",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      8352516,
+      34907667,
+      34910905,
+      9096931
+    ],
+    "video_path": "output/zaiqa/20261217T170745Z-c7190092/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261217T170745Z-c7190092/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-17T17:09:25.128032+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "e0CoLYO6DqI"
   }
 ]
