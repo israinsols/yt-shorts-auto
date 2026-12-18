@@ -2061,5 +2061,41 @@
     "status": "uploaded",
     "thumbnail_status": "uploaded",
     "youtube_video_id": "kXxNGMMo_M0"
+  },
+  {
+    "id": "20261218T190911Z-a7fe14ad",
+    "topic": "How to use Android's built-in Bedtime Mode to automatically fade your screen to grayscale and silence notifications at night to improve sleep quality without downloading extra apps.",
+    "title": "Bedtime Mode Android: Turn Screen Grayscale Automatically",
+    "description": "Learn how to use Android Bedtime Mode to automatically fade your screen to grayscale and silence notifications at night for better sleep.",
+    "tags": [
+      "Android Bedtime Mode",
+      "grayscale screen Android",
+      "improve sleep quality",
+      "Android productivity hacks",
+      "phone tricks for beginners",
+      "silence notifications at night"
+    ],
+    "script": "Stop checking your phone at night by turning your screen completely grayscale automatically. Open your Android settings, tap Digital Wellbeing, and select Bedtime Mode. Turn on screen options to fade your display and silence notifications on a schedule so you sleep better without extra apps.",
+    "keywords": [
+      "person holding Android phone in dark room",
+      "finger tapping Settings icon on Android screen",
+      "Digital Wellbeing menu showing Bedtime Mode option",
+      "phone screen displaying grayscale mode at night"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "en-US-AriaNeural",
+    "clip_ids": [
+      7279746,
+      17808481,
+      39833722,
+      7279035
+    ],
+    "video_path": "output/20261218T190911Z-a7fe14ad/final.mp4",
+    "thumbnail_path": "output/20261218T190911Z-a7fe14ad/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-12-18T19:11:01.679622+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "uploaded",
+    "youtube_video_id": "Ky7k7G2rQSY"
   }
 ]
