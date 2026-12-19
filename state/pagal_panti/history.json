@@ -1225,5 +1225,37 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "AUbPvTYHGYQ"
+  },
+  {
+    "id": "20261219T201100Z-e34ee593",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka pencil sharpener khol kar dekhein aur andar se wo 10 saal purana pencil ka choora aur blade nikal aaye, aur aapko lage ke aapne kisi purani archaeological site se koi confidential nuclear waste container dhoond liya hai.",
+    "title": "Pencil Sharpener Nuclear Waste: Desi Bachpan Ka Khufia Raaz",
+    "description": "Raat ko purana pencil sharpener khola toh 10 saal purana choora aur blade nikal aya, bilkul kisi secret nuclear waste container jaisa!",
+    "tags": [
+      "desi comedy",
+      "pakistani moments",
+      "school days",
+      "relatable humor",
+      "childhood memories"
+    ],
+    "script": "Raat ko akele jab purana pencil sharpener khola, toh andar se wo das saal purana pencil ka choora aur blade nikal aya! Kasam se laga ke maine kisi purani archaeological site se koi confidential nuclear waste container dhoond liya hai. Ab lag raha hai bomb squad ko bulana parega, warna ye purana choora dhoom macha dega!",
+    "narration_script": "Raat ke sannate mein jab maine apna bachpan ka wo purana metal wala pencil sharpener khol kar dekha, toh sach mein ek ajeeb sa dahshatnak manzar samne aya! Andar wo das saal purana jamah shuda pencil ka choora aur wo rust khaya hua chota sa blade aise chamak raha tha, jaise maine kisi khufia archaeological site se koi confidential nuclear waste ka container nikal liya ho. Dil ne foran kaha ke bhai abhi bomb squad ko call karo, warna ye purana desi gunpowder fat na jaye. Bachpan ki ye choti moti cheezein bhi kitna bara suspense movie scene ban deti hain!",
+    "keywords": [
+      "vertical endless runner game jumping over obstacles gameplay",
+      "mobile portrait runner game collecting shiny coins gameplay",
+      "vertical running game shifting lanes smoothly gameplay",
+      "endless runner game fast sprinting action gameplay"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261219T201100Z-e34ee593/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261219T201100Z-e34ee593/thumbnail.jpg",
+    "duration_seconds": 24.7,
+    "created_at": "2026-12-19T20:12:17.242983+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "QwAI0YQKmBQ"
   }
 ]
