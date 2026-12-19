@@ -1370,5 +1370,44 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "e0CoLYO6DqI"
+  },
+  {
+    "id": "20261219T154334Z-99acab15",
+    "topic": "Pasni ki traditional dish 'Machli Ka Salan' ko local fresh samundari machli aur dadi ke purane masalon ke sath mitti ki handi mein banane ka tareeqa aur iski Makran coast ke qadeem mahigiron ki purani riwayat",
+    "title": "Machli Ka Salan: Makran Coast Ki Qadeem Riwayat Aur Mitti Ki Handi Ki Recipe",
+    "description": "Makran coast ke qadeem mahigiron ki riwayat ke mutabiq mitti ki handi mein local fresh samundari machli aur dadi ke purane masalon se Machli Ka Salan banane ka asaan tareeqa seekhiye.",
+    "tags": [
+      "Machli Ka Salan",
+      "Pakistani Regional Foods",
+      "Makran Coast Recipes",
+      "Traditional Fish Curry",
+      "Mitti Ki Handi Recipes",
+      "Local Seafood Pakistan",
+      "Desi Food Secrets"
+    ],
+    "script": "Makran coast ke qadeem mahigiron ki riwayat hai yeh Machli Ka Salan. Sab se pehle mitti ki handi mein sarsoon ka tel garam karein. Phir dadi ke purane pise hue masale aur pyaz ka paste bhun kar, local fresh samundari machli ke tukde shamil kar dein. Thora pani daal kar halki aanch par pakayein. Tayyar hai lajawab machli ka salan.",
+    "narration_script": "Makran coast ke qadeem mahigiron ki yeh ek behad purani aur lajawab riwayat hai, jise aaj hum mitti ki handi mein taiyar karne ja rahe hain. Iska asal zaiqa local fresh samundari machli aur dadi ke un purane masalon ki khushboo mein chupa hai jo salson ke tel aur pyaz ke sath mil kar ek lajawab gravy banate hain. Sab se pehle mitti ki handi mein tel garam karke masalon ko achi tarah bhun lein, aur phir samundari machli ke fresh tukde shamil karke halki aanch par paka lein taake saara zaiqa barqarar rahe.",
+    "keywords": [
+      "Makran coast sea waves",
+      "Traditional clay pot cooking",
+      "Fresh raw sea fish",
+      "Hot fish curry in clay pot"
+    ],
+    "hook_style": "story",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      40235748,
+      40382699,
+      8351874,
+      37331734
+    ],
+    "video_path": "output/zaiqa/20261219T154334Z-99acab15/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261219T154334Z-99acab15/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-12-19T15:46:10.531328+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "sUE-wHgkd7k"
   }
 ]
