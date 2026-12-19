@@ -2097,5 +2097,40 @@
     "status": "uploaded",
     "thumbnail_status": "uploaded",
     "youtube_video_id": "Ky7k7G2rQSY"
+  },
+  {
+    "id": "20261219T184008Z-469695af",
+    "topic": "How to use Android's built-in Quick Share feature to instantly transfer large files and photos between your phone and PC wirelessly without installing extra apps.",
+    "title": "Quick Share: How to Transfer Files from Android to PC Wirelessly",
+    "description": "Learn how to use Android Quick Share to instantly transfer large files and photos between your phone and PC wirelessly without installing extra apps.",
+    "tags": [
+      "Quick Share Android to PC",
+      "transfer files wirelessly",
+      "Android file transfer PC",
+      "no app file sharing",
+      "beginner tech tips"
+    ],
+    "script": "Did you know you can instantly transfer large photos and files from your Android phone to a Windows PC wirelessly without installing any extra apps? Just turn on Quick Share on your phone and open the Quick Share app on your PC. Drag your files to the screen, tap your device name, and the transfer finishes in seconds.",
+    "keywords": [
+      "smartphone settings menu showing Quick Share toggle",
+      "Windows desktop showing open Quick Share app window",
+      "finger dragging image files onto the PC sharing window",
+      "progress bar completing transfer on phone and laptop screens"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "en-US-GuyNeural",
+    "clip_ids": [
+      13929678,
+      38410499,
+      15162384,
+      7801547
+    ],
+    "video_path": "output/20261219T184008Z-469695af/final.mp4",
+    "thumbnail_path": "output/20261219T184008Z-469695af/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-19T18:42:28.844929+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "uploaded",
+    "youtube_video_id": "LQk6AOfsm9Y"
   }
 ]
