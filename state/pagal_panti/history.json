@@ -1257,5 +1257,38 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "QwAI0YQKmBQ"
+  },
+  {
+    "id": "20261220T203238Z-523909a7",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka calculator nikal kar usme '5318008' type karke usay ulta karein aur screen par wo purana calculator wala funny word dekh kar aisi over-acting mein hasne lagein jaise aapne duniya ka sab se brilliant joke sun liya ho.",
+    "title": "Calculator 5318008 wala bachpana aur raat ki tanhaai",
+    "description": "Raat ko purana school ka calculator nikal kar 5318008 type karne ki nostaligic aur ajeeb khushi.",
+    "tags": [
+      "desi comedy",
+      "school memories",
+      "calculator prank",
+      "relatable reels",
+      "pakistani humor",
+      "childhood nostalgia"
+    ],
+    "script": "Raat ke do baje achanak purana school wala calculator hath lag gaya. Socha thora bachpan yaad karlein. Fatafat number type kiya, screen ko ulta kiya aur wo classic word dekh kar aisi over acting mein hasne laga jaise aam insaan nahi balki villain ne duniya ki sabse badi saazish jeet li ho. Bachpan gaya nahi yaar.",
+    "narration_script": "Kya aapko yaad hai wo purana school ka zamana jab hum raton ko chup kar ke calculator se aisi harkatein karte thay? Kal raat achanak drawer saaf karte waqt mera wohi purana, dhool bhara solar calculator mil gaya. Dil mein bachpan ka shaitaan jaag utha. Maine foran us par wohi classic code type kiya, calculator ko ulta kiya aur screen ki taraf dekhte hi aisi behuda, over-acting wali hasi hasne laga jaisay duniya ka sab se brilliant joke sun liya ho. Ghar walay jag jatay agar main awaz na rokta, par dil khush ho gaya.",
+    "keywords": [
+      "character collecting coins endless runner gameplay",
+      "character jumping over obstacle endless runner gameplay",
+      "character shifting lane endless runner gameplay",
+      "character sprinting fast endless runner gameplay"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261220T203238Z-523909a7/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261220T203238Z-523909a7/thumbnail.jpg",
+    "duration_seconds": 21.7,
+    "created_at": "2026-12-20T20:34:06.251225+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "WjkgZy1ZXsU"
   }
 ]
