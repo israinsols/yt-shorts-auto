@@ -2132,5 +2132,41 @@
     "status": "uploaded",
     "thumbnail_status": "uploaded",
     "youtube_video_id": "LQk6AOfsm9Y"
+  },
+  {
+    "id": "20261220T184153Z-84d2230c",
+    "topic": "How to use Android's built-in Smart Reply feature in the keyboard settings to automatically suggest quick, context-aware responses to incoming text messages without typing manually.",
+    "title": "Smart Reply Android: Send Fast Texts Without Typing",
+    "description": "Learn how to use Android Smart Reply to automatically suggest quick, context-aware responses to incoming text messages without typing manually.",
+    "tags": [
+      "Smart Reply Android",
+      "Android keyboard settings",
+      "auto reply text messages",
+      "phone productivity hacks",
+      "beginner tech tips",
+      "useful android tools"
+    ],
+    "script": "Stop typing out every text message manually. You can reply instantly using Android's built-in Smart Reply feature. First, open your phone settings and tap on system or keyboard languages. Next, enable Smart Reply suggestions. Now, when a message arrives, just tap the suggested bubble to send a quick response instantly.",
+    "keywords": [
+      "smartphone screen showing an incoming text message notification",
+      "finger tapping phone settings icon to open system menu",
+      "toggle switch turning on smart reply feature",
+      "finger tapping a suggested reply bubble above keyboard"
+    ],
+    "hook_style": "top_3",
+    "voice": "en-GB-SoniaNeural",
+    "clip_ids": [
+      32365211,
+      8551164,
+      39148931,
+      40305641
+    ],
+    "video_path": "output/20261220T184153Z-84d2230c/final.mp4",
+    "thumbnail_path": "output/20261220T184153Z-84d2230c/thumbnail.jpg",
+    "duration_seconds": 23.69,
+    "created_at": "2026-12-20T18:43:52.523512+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "uploaded",
+    "youtube_video_id": "d4zWd9yM_fk"
   }
 ]
