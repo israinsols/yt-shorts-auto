@@ -1409,5 +1409,43 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "sUE-wHgkd7k"
+  },
+  {
+    "id": "20261220T155853Z-20b5bb0d",
+    "topic": "Gawadar ki traditional dish 'Daidar' ko local khajoor aur gandum ke sath mitti ke bartan mein banane ka tareeqa aur iski Makran coast ke qadeem mahigiron ki purani riwayat",
+    "title": "Gawadar ki Traditional Dish Daidar: Makran Coast ki Qadeem Riwayat",
+    "description": "Gawadar ki traditional dish Daidar ko local khajoor aur gandum ke sath mitti ke bartan mein banane ka tareeqa aur iski Makran coast ke qadeem mahigiron ki purani riwayat janiye.",
+    "tags": [
+      "Gawadar food",
+      "Daidar dish",
+      "Makran coast",
+      "Pakistani regional foods",
+      "Balochistan traditional food",
+      "local ingredients"
+    ],
+    "script": "Kya aap jantay hain ke Gawadar ki traditional dish Daidar kaise banti hai? Makran coast ke qadeem mahigiron ki yeh purani riwayat local khajoor aur gandum ko mila kar mitti ke bartan mein tayyar ki jati hai. Iska maqsad samandar par jane wale mahigiron ko taqat dena tha. Aaj bhi yeh recipe usi qadeem andaz mein pakai jati hai.",
+    "narration_script": "Kya aap yeh jantay hain ke Gawadar ki traditional dish Daidar kaise tayyar ki jati hai? Makran coast ke qadeem mahigiron ki yeh ek bohat purani riwayat hai, jise local khajoor aur gandum ka istemal karte hue mitti ke bartan mein banaya jata hai. Tarikh ke mutabiq, yeh khana samandar par lambay safar par jane wale mahigiron ko bharpoor taqat dene ke liye banaya jata tha. Aaj bhi is ilaqay ke log is qadeem aur roayati tareeqa-e-kar ko zinda rakhe hue hain, aur yeh recipe usi purane roayati andaz mein tayyar ki jati hai.",
+    "keywords": [
+      "Makran coast fishing village",
+      "local dates and wheat",
+      "traditional clay pot cooking",
+      "cooked Daidar dish serving"
+    ],
+    "hook_style": "question",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      36745206,
+      8912057,
+      34906952,
+      34355147
+    ],
+    "video_path": "output/zaiqa/20261220T155853Z-20b5bb0d/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261220T155853Z-20b5bb0d/thumbnail.jpg",
+    "duration_seconds": 20.45,
+    "created_at": "2026-12-20T16:01:10.589807+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "failed",
+    "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
+    "youtube_video_id": "Um0crjbdneA"
   }
 ]
