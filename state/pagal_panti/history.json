@@ -1290,5 +1290,34 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "WjkgZy1ZXsU"
+  },
+  {
+    "id": "20261221T233050Z-85617177",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka intercom ya toy telephone utha kar aisi serious English mein business meeting karne ki acting karein jaise aap kisi multinational company ke CEO hain, aur tabhi piche se chhota bhai aakar phone ka doosra sira pakad kar bole ke 'sir, board meeting khatam ho gayi ho toh ab jaldi se jaakar do plate maggi bana dein'.",
+    "title": "Toy telephone CEO acting scene with chhota bhai",
+    "description": "A funny relatable sketch about pretending to be a multinational CEO on an old toy phone until the younger brother ruins the meeting.",
+    "tags": [
+      "desi comedy",
+      "pakistani comedy",
+      "brother sister comedy",
+      "relatable reels",
+      "funny skits"
+    ],
+    "script": "Raat ko akelay kamray mein purana toy phone utha kar aisi angrezi mein baat karta hoon jaisay kisi multinational company ka CEO hoon. Sab documents check ho rahay hain. Tabhi peechay say chhota bhai doosra sira pakar kar bolta hai, sir, board meeting khatam ho gayi ho toh ab jaldi se do plate maggi bana dein.",
+    "narration_script": "Jab bhi raat ke sannaatay mein koi purana toy telephone ya intercom haath lag jata hai, toh banda achanak hi kisi multinational company ka CEO banne ki acting shuru kar deta hai. Full professional English mein serious business meeting chal rahi hoti hai, lagta hai poori dunya ka burden humare hi kandhon par hai. Hum keh rahe hotay hain ke saari deals final samjhi jayein. Magar tabhi peechay say chhota bhai aakar phone ka doosra sira pakar leta hai aur aisi strict awaz mein bolta hai ke sir, agar board meeting khatam ho gayi ho toh ab uthein aur jaldi se jaakar kitchen mein do plate maggi bana dein.",
+    "keywords": [
+      "character jumping over obstacles in endless runner gameplay",
+      "character collecting shiny gold coins in vertical runner gameplay",
+      "character shifting lanes dodging barriers in runner gameplay",
+      "character sprinting fast towards finish line in runner gameplay"
+    ],
+    "hook_style": "top_3",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261221T233050Z-85617177/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261221T233050Z-85617177/thumbnail.jpg",
+    "duration_seconds": 23.98,
+    "created_at": "2026-12-21T23:32:14.414058+00:00",
+    "status": "generated"
   }
 ]
