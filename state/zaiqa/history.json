@@ -1447,5 +1447,40 @@
     "thumbnail_status": "failed",
     "thumbnail_error": "YouTube rejected the custom thumbnail with HTTP 403: The authenticated user doesn't have permissions to upload and set custom video thumbnails..",
     "youtube_video_id": "Um0crjbdneA"
+  },
+  {
+    "id": "20261221T200551Z-5bb035f6",
+    "topic": "Pasni ki traditional dish 'Balochi Sajji' ko khulay asman ke niche angoaron par banane ka tareeqa aur iski Makran coast ke qadeem safar aur mahigiron ki purani riwayat",
+    "title": "Balochi Sajji Recipe: Makran Coast ki Qadeem Riwayat",
+    "description": "Balochi Sajji banane ka tarika aur Makran coast ke mahigiron ki qadeem riwayat ke peechay ki haqeeqat janein is short mein.",
+    "tags": [
+      "Balochi Sajji",
+      "Pakistani regional foods",
+      "Makran coast traditions",
+      "Sajji recipe",
+      "local ingredients",
+      "food history Pakistan"
+    ],
+    "script": "Balochi Sajji ko khulay asman ke niche angoaron par banane ki yeh riwayat Makran coast ke qadeem safar aur mahigiron ki purani kahaniyan se juri hai. Halanki log ise sadiyon purana shikar ka tarika kehte hain, asal mein yeh samundari safar ke doran fresh gosht ko mehfooz rakhne aur pakane ka ek amli tareeqa tha, jo aaj bhi popular hai.",
+    "narration_script": "Balochi Sajji ko khulay asman ke niche angoaron par tayyar karne ki yeh dilchasp riwayat Makran coast ke qadeem safar aur wahan ke mahigiron ki purani zindagi se juri hui hai. Aksar log ise shikar ki sadiyon purani kahaniyon se jortay hain, magar asal mein yeh samundari safar ke doran fresh gosht ko asani se pakane aur bhook mitane ka ek behad amli aur purana tareeqa tha, jo aaj bhi apni asli khushboo aur lazeez zaiqay ke sath hamari food history ka ek bohot hi aham aur lajawab hissa mana jata hai.",
+    "keywords": [
+      "burning coals outdoors",
+      "raw mutton skewers",
+      "Makran coast beach",
+      "cooked Sajji serving"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      4769251,
+      40265198,
+      36625664,
+      27469535
+    ],
+    "video_path": "output/zaiqa/20261221T200551Z-5bb035f6/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261221T200551Z-5bb035f6/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-12-21T20:07:28.507117+00:00",
+    "status": "generated"
   }
 ]
