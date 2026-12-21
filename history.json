@@ -2168,5 +2168,42 @@
     "status": "uploaded",
     "thumbnail_status": "uploaded",
     "youtube_video_id": "d4zWd9yM_fk"
+  },
+  {
+    "id": "20261221T221048Z-0b2ff98b",
+    "topic": "How to use Android's built-in Sound Notifications feature to automatically alert you with visual flashing lights or phone vibrations when a smoke alarm or doorbell rings without downloading extra apps.",
+    "title": "Sound Notifications Android Guide: Alert Lights for Smoke Alarms",
+    "description": "Learn how to use Android's built-in Sound Notifications feature to get flashing lights and vibrations when your smoke alarm or doorbell rings without downloading extra apps.",
+    "tags": [
+      "Sound Notifications Android",
+      "accessibility features",
+      "Android accessibility tools",
+      "smoke alarm alerts",
+      "phone vibration alerts",
+      "beginner tech tips",
+      "Android hidden features"
+    ],
+    "script": "Never miss a doorbell or smoke alarm again using Android's built-in Sound Notifications tool. First, open your phone settings, tap accessibility, and turn on Sound Notifications. Next, choose your preferred alert sounds like smoke alarms or doorbells. Now, your phone will automatically flash the camera light or vibrate strongly whenever those specific sounds occur.",
+    "keywords": [
+      "Person opening Android settings menu",
+      "Tapping the accessibility feature icon",
+      "Selecting smoke alarm and doorbell options",
+      "Phone camera flash blinking on table"
+    ],
+    "hook_style": "story",
+    "voice": "en-GB-RyanNeural",
+    "clip_ids": [
+      37340279,
+      7694474,
+      9460163,
+      3626978
+    ],
+    "video_path": "output/20261221T221048Z-0b2ff98b/final.mp4",
+    "thumbnail_path": "output/20261221T221048Z-0b2ff98b/thumbnail.jpg",
+    "duration_seconds": 23.74,
+    "created_at": "2026-12-21T22:13:20.799438+00:00",
+    "status": "uploaded",
+    "thumbnail_status": "uploaded",
+    "youtube_video_id": "UhAs1Yqu2uE"
   }
 ]
