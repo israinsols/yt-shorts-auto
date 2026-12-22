@@ -2205,5 +2205,38 @@
     "status": "uploaded",
     "thumbnail_status": "uploaded",
     "youtube_video_id": "UhAs1Yqu2uE"
+  },
+  {
+    "id": "20261222T202931Z-93b4827f",
+    "topic": "How to use Android's built-in Magnification shortcut gesture to instantly zoom in on hard-to-read buttons or details anywhere on your screen without downloading extra apps.",
+    "title": "Android Magnification Shortcut: How to Zoom in on Any Screen Instantly",
+    "description": "Learn how to use Android's built-in Magnification shortcut gesture to instantly zoom in on hard-to-read buttons or details anywhere on your display.",
+    "tags": [
+      "Android Magnification shortcut",
+      "zoom in Android screen",
+      "Android accessibility settings",
+      "beginner tech tips",
+      "phone tricks"
+    ],
+    "script": "Want to instantly zoom in on any tiny button or text on your phone without downloading apps? Open your Android settings, go to accessibility, and tap magnification. Turn on the shortcut toggle. Now, just tap the floating button at the bottom of your screen to instantly magnify any detail, map, or photo right where you need it.",
+    "keywords": [
+      "finger tapping Android settings icon on home screen",
+      "scrolling down accessibility menu and tapping magnification",
+      "toggling the blue magnification shortcut switch on",
+      "tapping the floating person icon to zoom in on a small screen button"
+    ],
+    "hook_style": "question",
+    "voice": "en-US-AriaNeural",
+    "clip_ids": [
+      41391077,
+      6115066,
+      40123634,
+      41379411
+    ],
+    "video_path": "output/20261222T202931Z-93b4827f/final.mp4",
+    "thumbnail_path": "output/20261222T202931Z-93b4827f/thumbnail.jpg",
+    "duration_seconds": 22.08,
+    "created_at": "2026-12-22T20:31:19.071095+00:00",
+    "status": "generated"
   }
 ]
