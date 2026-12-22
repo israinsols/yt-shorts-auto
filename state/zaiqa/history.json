@@ -1482,5 +1482,40 @@
     "duration_seconds": 20.98,
     "created_at": "2026-12-21T20:07:28.507117+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261222T175229Z-14e7ce11",
+    "topic": "Pasni ki traditional dish 'Daidar' ko local khajoor aur gandum ke sath mitti ke bartan mein banane ka tareeqa aur iski Makran coast ke qadeem mahigiron ki purani riwayat",
+    "title": "Daidar recipe: Makran ke qadeem mahigiron ki traditional khajoor aur gandum dish",
+    "description": "Seekhiye Makran coast ke qadeem mahigiron ki riwayati dish Daidar ko mitti ke bartan mein local khajoor aur gandum ke sath banane ka asaan tareeqa.",
+    "tags": [
+      "Daidar recipe",
+      "Makran traditional food",
+      "Balochistan regional food",
+      "Khajoor aur gandum dish",
+      "Mitti ke bartan cooking",
+      "Pakistani regional foods"
+    ],
+    "script": "Did you know Makran coast ke qadeem mahigir Daidar banate thay? Yeh traditional dish local khajoor aur gandum se tayyar hoti hai. Sab se pehle gandum ko mitti ke bartan mein bhigoye phir ismein local khajoor shamil karein. Isko halki aag par pakane se gari aur rohani khushbudar dish banti hai jo sadiyon purani riwayat ki yaad dilati hai.",
+    "narration_script": "Kya aap jante hain ke Makran coast ke qadeem mahigir sadiyon se ek behad khas riwayati dish Daidar tayyar karte aaye hain? Yeh purani aur lazeez dish mukami taur par milne wale khajoor aur gandum ka istemal karke banai jati hai. Isko banane ke liye sab se pehle gandum ko mitti ke rowayati bartan mein bhigoya jata hai aur phir usmein narm local khajoor shamil kiye jate hain. Mitti ke bartan ki halki aag par is mawaad ko der tak pakane se ek gari aur khushbudar traditional dish tayyar hoti hai jo is ilaqe ki qadeem mahigir riwayat ki sachi pehchan hai.",
+    "keywords": [
+      "Makran coast seashore waves",
+      "Raw dates and wheat grains",
+      "Clay pot cooking on fire",
+      "Traditional cooked porridge dish"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      38721866,
+      5538176,
+      34945425,
+      34804184
+    ],
+    "video_path": "output/zaiqa/20261222T175229Z-14e7ce11/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261222T175229Z-14e7ce11/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-22T17:55:34.899677+00:00",
+    "status": "generated"
   }
 ]
