@@ -1517,5 +1517,41 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-22T17:55:34.899677+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261223T174641Z-6dfa05bb",
+    "topic": "Gwadar ki traditional dish 'Balochi Fish Curry' ko local fresh samundari machli aur dadi ke purane masalon ke sath mitti ki handi mein banane ka tareeqa aur iski Makran coast ke qadeem mahigiron ki purani riwayat",
+    "title": "Balochi Fish Curry Recipe: Gwadar ki Traditional Mitti Handi Machli",
+    "description": "Seekhiye Gwadar ki authentic Balochi Fish Curry banane ka tareeqa jo mitti ki handi aur traditional masalon se tayyar hoti hai. Yeh Makran coast ke qadeem mahigiron ki riwayat ka ek lajawab hissa hai.",
+    "tags": [
+      "Balochi Fish Curry",
+      "Gwadar food",
+      "Pakistani regional food",
+      "Mitti handi recipes",
+      "Makran coast traditions",
+      "Traditional fish curry",
+      "Balochistan cuisine"
+    ],
+    "script": "Gwadar ki traditional Balochi Fish Curry banane ke liye sab se pehle local fresh samundari machli lein. Phir dadi ke purane masalon ko pees kar mitti ki handi mein tayyar karein. Is qadeem riwayat ke mutabiq, machli ko halki aanch par pakaya jata hai taake asli zaiqa barqarar rahe aur behtareen khushboo aaye.",
+    "narration_script": "Gwadar ki traditional Balochi Fish Curry banana behad asan aur lajawab hai. Iski shuruwat karne ke liye sab se pehle local fresh samundari machli hasil ki jati hai jo Makran coast ke mahigiron ki purani riwayat ka aik aham hissa hai. Phir dadi ke purane aur khalis masalon ko traditional tareeqay se pees kar mitti ki handi mein shamil kiya jata hai. Akhir mein machli ko mitti ki handi ke andar munaasib aanch par pakaya jata hai taake uska asli aur rohani zaiqa mukammal taur par bahar aaye aur aapko aik behtareen khushboo aur lajawab khana mil sake.",
+    "keywords": [
+      "fresh sea fish market Gwadar",
+      "traditional stone spices grinding",
+      "clay pot cooking over fire",
+      "cooked Balochi fish curry bowl"
+    ],
+    "hook_style": "top_3",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      15679162,
+      37336735,
+      34888207,
+      37336712
+    ],
+    "video_path": "output/zaiqa/20261223T174641Z-6dfa05bb/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261223T174641Z-6dfa05bb/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-23T17:47:54.645432+00:00",
+    "status": "generated"
   }
 ]
