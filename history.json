@@ -2238,5 +2238,39 @@
     "duration_seconds": 22.08,
     "created_at": "2026-12-22T20:31:19.071095+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261223T200429Z-83c6acd0",
+    "topic": "How to use Android's built-in Select to Speak feature to instantly have your phone read long articles or web pages out loud to you without downloading extra apps.",
+    "title": "Select to Speak Android: Read Any Article Out Loud Instantly",
+    "description": "Learn how to use Android's built-in Select to Speak feature to instantly have your phone read long articles and web pages out loud without downloading extra apps.",
+    "tags": [
+      "Select to Speak Android",
+      "read web pages out loud",
+      "Android accessibility features",
+      "productivity hacks",
+      "phone tricks for beginners",
+      "text to speech Android"
+    ],
+    "script": "Stop downloading extra apps to read long articles. Android's built-in Select to Speak feature reads any web page out loud for you instantly. First, open your phone Settings, tap Accessibility, and turn on Select to Speak. Next, open any article in your browser. Finally, tap the new floating playback button on your screen to listen.",
+    "keywords": [
+      "Android Settings menu accessibility option",
+      "turning on the Select to Speak toggle switch",
+      "long news article open in a mobile web browser",
+      "floating play button on screen with highlighted text"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "en-US-GuyNeural",
+    "clip_ids": [
+      6321910,
+      6520259,
+      10449873,
+      30251885
+    ],
+    "video_path": "output/20261223T200429Z-83c6acd0/final.mp4",
+    "thumbnail_path": "output/20261223T200429Z-83c6acd0/thumbnail.jpg",
+    "duration_seconds": 22.51,
+    "created_at": "2026-12-23T20:06:59.206730+00:00",
+    "status": "generated"
   }
 ]
