@@ -1378,5 +1378,34 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-23T21:54:55.897403+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261224T215550Z-7c9ad787",
+    "topic": "Jab aap ghar mein raat ke waqt akele apna purana school ka fountain pen nikal kar uski nib saaf karne lagte hain aur achanak syahi (ink) aapke pure haath aur munh par aise phail jaye ke aapko lage ke aapne kisi bank robbery mein hissa liya hai aur ab police aapko dhund rahi hai.",
+    "title": "School ka purana fountain pen aur raton rat bank robber banne ka safar",
+    "description": "Rat ko purana school ka fountain pen saaf karte hue achanak syahi pure munh par phail gayi aur laga ke hum koi bade bank robber hain.",
+    "tags": [
+      "pakistani comedy",
+      "school days memories",
+      "fountain pen ink",
+      "desi household",
+      "relatable humor"
+    ],
+    "script": "Rat ke do baje jab maine apna purana school wala fountain pen nikal kar uski nib saaf karni shuru ki, toh achanak syahi ka ek dhamaka hua. Mera pura chehra aur haath neelay rang se rang gaye. Aaina dekha toh laga ke kisi bank robbery mein hissa le kar bhaag raha hoon aur ab police mujhe pakadne aa rahi hai.",
+    "narration_script": "Raat ke do baj rahe thay aur humne apna bachpan ka woh purana school wala fountain pen nikal liya. Socha zara nib saaf kar lein, purani yaadein taaza ho jayengi. Lekin jaise hi humne nib ko thoda hilaaya, woh purani syahi ka samandar achanak phat gaya. Humara pura munh aur dono haath neelay rang mein aise nahaye ke aaina dekh kar khud par taras aa gaya. Halat yeh ho gayi thi ke humein yakeen hi nahi ho raha tha ke hum apne hi kamre mein baithe hain ya kisi bade bank ko loot kar seedha police kimost wanted list mein aa chuke hain.",
+    "keywords": [
+      "character collecting gold coins in endless runner gameplay",
+      "avatar jumping over rooftop barriers in endless runner gameplay",
+      "runner sliding under wooden obstacles in endless runner gameplay",
+      "character sprinting through alleyways in endless runner gameplay"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261224T215550Z-7c9ad787/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261224T215550Z-7c9ad787/thumbnail.jpg",
+    "duration_seconds": 20.83,
+    "created_at": "2026-12-24T21:57:07.617616+00:00",
+    "status": "generated"
   }
 ]
