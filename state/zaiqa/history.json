@@ -1553,5 +1553,40 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-23T17:47:54.645432+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261224T173513Z-03c8f06c",
+    "topic": "Jhang ka traditional 'Thalay Wala Naan' ko tandoor ki garam raakh aur desi ghee ke sath banane ka tareeqa aur iski is qadeem shahar ki malai aur doodh ki purani riwayat",
+    "title": "Thalay Wala Naan: Jhang Ka Riwayati Naan Aur Doodh Malai Ki Kahani",
+    "description": "Jhang ke traditional Thalay Wala Naan ko tandoor ki garam raakh aur desi ghee ke sath banane ka asal tareeqa aur yahan ki malai doodh ki purani riwayat janiye.",
+    "tags": [
+      "Thalay Wala Naan",
+      "Jhang food",
+      "Pakistani regional food",
+      "Desi ghee naan",
+      "Traditional Pakistani bread",
+      "Jhang food culture"
+    ],
+    "script": "Jhang ka mashhoor Thalay Wala Naan garam tandoor ki raakh par sek kar tayyar kiya jata hai. Is purane shahar ki malai aur doodh ki riwayat sadiyon purani hai. Pehle naan ko raakh par rakhte hain, phir is par bharpoor desi ghee lagate hain. Yeh khasta aur lazeez naan Jhang ki khas pehchan hai.",
+    "narration_script": "Jhang ka yeh mashhoor aur riwayati Thalay Wala Naan kisi jaadu se kam nahi hai. Isko banane ka andaaz bilkul alag hai kyunki yeh aam tandoor ki tarah nahi balki garam raakh par sek kar tayyar kiya jata hai. Is qadeem shahar ki pehchan yahan ka khalis doodh aur malai hai jo is naan ka maza dobala kar dete hain. Jab is garam naan par bharpoor desi ghee lagaya jata hai, toh iski khushboo door door tak phail jati hai. Yeh sirf aik naan nahi balke Jhang ki sadiyon purani food history ki aik zinda misaal hai jo aaj bhi logon ki pasand bani hui hai.",
+    "keywords": [
+      "hot clay tandoor ashes",
+      "fresh milk cream bucket",
+      "pouring desi ghee on naan",
+      "crispy traditional naan food"
+    ],
+    "hook_style": "story",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      34418812,
+      8064133,
+      35370127,
+      41065240
+    ],
+    "video_path": "output/zaiqa/20261224T173513Z-03c8f06c/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261224T173513Z-03c8f06c/thumbnail.jpg",
+    "duration_seconds": 23.57,
+    "created_at": "2026-12-24T17:37:10.246291+00:00",
+    "status": "generated"
   }
 ]
