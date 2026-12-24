@@ -2272,5 +2272,39 @@
     "duration_seconds": 22.51,
     "created_at": "2026-12-23T20:06:59.206730+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261224T200731Z-207d2cd6",
+    "topic": "How to use Android's built-in One-Handed Mode gesture to easily reach top-screen buttons and apps using a simple swipe down at the bottom edge without stretching your fingers or downloading extra apps.",
+    "title": "One-Handed Mode Android: Reach Top Apps Easily",
+    "description": "Learn how to use Android's One-Handed Mode gesture to easily reach top-screen buttons with a simple swipe down. This quick beginner tutorial helps you navigate your phone effortlessly without stretching your fingers.",
+    "tags": [
+      "One-Handed Mode Android",
+      "Android tricks",
+      "phone productivity tips",
+      "easy Android gesture",
+      "beginner tech tips",
+      "reach top screen Android"
+    ],
+    "script": "Did you know you can easily reach the top of your Android screen without stretching your fingers? Just open your phone settings, go to gestures, and turn on One-Handed Mode. Now, simply swipe down at the very bottom edge of your screen. The entire display slides down instantly, letting you tap any top button with zero effort.",
+    "keywords": [
+      "finger stretching to reach top of phone screen",
+      "tapping phone settings gesture menu on Android",
+      "swiping down at bottom edge of phone",
+      "Android screen sliding down into One-Handed Mode"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "en-GB-SoniaNeural",
+    "clip_ids": [
+      7568746,
+      4631131,
+      36656153,
+      8165696
+    ],
+    "video_path": "output/20261224T200731Z-207d2cd6/final.mp4",
+    "thumbnail_path": "output/20261224T200731Z-207d2cd6/thumbnail.jpg",
+    "duration_seconds": 22.22,
+    "created_at": "2026-12-24T20:09:19.473567+00:00",
+    "status": "generated"
   }
 ]
