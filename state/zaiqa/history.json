@@ -1588,5 +1588,39 @@
     "duration_seconds": 23.57,
     "created_at": "2026-12-24T17:37:10.246291+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261225T173109Z-b9c7dc5f",
+    "topic": "Kamoke ka traditional 'Chawal' (Basmati Pulao) ko purane lohe ke patelay aur desi ghee mein dum de kar banane ka tareeqa aur iski is qadeem 'Rice Bowl of Pakistan' ke z زرi kisanon ki purani riwayat",
+    "title": "Kamoke Chawal Basmati Pulao: Purane Tareeqay Se Banane Ka Asal Tarika",
+    "description": "Seekhiye kaise Kamoke ka traditional Chawal Basmati Pulao purane lohe ke patelay aur desi ghee mein dum de kar tayyar kiya jata hai.",
+    "tags": [
+      "Kamoke Chawal",
+      "Basmati Pulao",
+      "Pakistani Regional Foods",
+      "Desi Ghee Pulao",
+      "Traditional Rice Recipe"
+    ],
+    "script": "Kamoke ka traditional Chawal Basmati Pulao banana behad asan hai. Pehle purane lohe ke patelay mein khalis desi ghee garam karein. Phir geeli khushboo wale purane basmati chawal aur masalay shamil karke halki aanch par dum par rakh dein. Yeh purani riwayat aapko deti hai behtareen khushboo aur lazeeb zaiqa jise kisanon ne sadiyon se zinda rakha hai.",
+    "narration_script": "Kya aap jante hain ke Kamoke ka traditional Chawal Basmati Pulao kaise tayyar hota hai? Iski asal kahani yeh hai ke yahan ke kisan sadiyon se purane lohe ke patelay aur khalis desi ghee ka istemal karte aye hain. Is tarike mein sab se pehle lohe ke patelay mein desi ghee garam kiya jata hai, phir us mein purane khushbudar basmati chawal aur rojayal masalay daal kar halki aanch par dum diya jata hai. Yeh qadeem tareeqa chawalon ki khushboo aur zaiqe ko mehfooz rakhta hai aur aaj bhi is ilaqe ki pehchan hai.",
+    "keywords": [
+      "old cast iron pot",
+      "pouring desi ghee",
+      "basmati rice in pot",
+      "cooked pulao serving"
+    ],
+    "hook_style": "question",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      7039194,
+      35474843,
+      40342172,
+      36886083
+    ],
+    "video_path": "output/zaiqa/20261225T173109Z-b9c7dc5f/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261225T173109Z-b9c7dc5f/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-12-25T17:33:25.793410+00:00",
+    "status": "generated"
   }
 ]
