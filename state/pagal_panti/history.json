@@ -1407,5 +1407,34 @@
     "duration_seconds": 20.83,
     "created_at": "2026-12-24T21:57:07.617616+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261225T215458Z-7b8046a0",
+    "topic": "Jab aap ghar mein akele iron karne ke liye table kholne lagte hain aur wo a aisi ajeeb si aawaz nikal kar phans jaye ke aapko lage ke yeh table nahi balki koi transformer robot hai jo abhi aap par attack karne wala hai.",
+    "title": "Ironing Table Transformer: Jab Ghar Mein Iron Table Attack Karday",
+    "description": "Yeh comedy short desi gharon mein akele iron karne ki funny situation par mabni hai jahan iron table ek robot lagti hai.",
+    "tags": [
+      "desi comedy",
+      "pakistani vlogs",
+      "relatable comedy",
+      "iron table",
+      "funny shorts"
+    ],
+    "script": "Akele ghar mein jab main ne iron table kholne ki koshish ki, toh us ne aisi ajeeb awaz nikali ke meri jaan halq mein aa gayi! Laga ke yeh koi table nahi, balki Transformer robot hai jo abhi mujh par laser beam marega. Pata nahi iska lever kholna hai ya isko password batana hai!",
+    "narration_script": "Kya aapko pata hai ke jab bhi koi insaan akele ghar mein aaram se kapde press karne ke liye iron table kholne ki koshish karta hai, toh wo aam table nahi rehti? Wo achanak ek aisi khaufnak ajeeb si aawaz nikal kar phans jati hai ke aadmi ko yakeen ho jata hai ke yeh table nahi balki koi khufia Transformer robot hai jo abhi apni gun nikal kar aap par hamla karne wala hai! Us waqt samajh hi nahi aata ke iska lever theek karna hai ya foran bhaag kar jaan bachani hai!",
+    "keywords": [
+      "character collecting coins in endless runner gameplay",
+      "character jumping over obstacles in endless runner gameplay",
+      "character shifting lanes in endless runner gameplay",
+      "character sprinting fast in endless runner gameplay"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261225T215458Z-7b8046a0/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261225T215458Z-7b8046a0/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-25T21:56:05.131094+00:00",
+    "status": "generated"
   }
 ]
