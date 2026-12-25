@@ -2306,5 +2306,39 @@
     "duration_seconds": 22.22,
     "created_at": "2026-12-24T20:09:19.473567+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261225T200035Z-be20d0a2",
+    "topic": "How to use Android's built-in Magnifier feature in the quick settings panel to instantly zoom in on hard-to-read labels or menus without downloading extra apps.",
+    "title": "Android Magnifier Shortcut: Zoom In Without Apps",
+    "description": "Learn how to use Android's built-in Magnifier quick setting to instantly read tiny text without downloading extra apps.",
+    "tags": [
+      "Android Magnifier",
+      "Android accessibility features",
+      "zoom in on phone screen",
+      "read tiny text android",
+      "phone tricks for beginners",
+      "android quick settings"
+    ],
+    "script": "Instantly zoom in on tiny text using your Android phone without downloading any apps. Swipe down twice from the top of your screen to open the quick settings panel. Tap the Magnifier tile to launch the tool. Drag the slider to instantly enlarge any hard-to-read menu or label right on your display.",
+    "keywords": [
+      "swiping down android notification panel twice",
+      "tapping magnifier icon in quick settings",
+      "dragging zoom slider on phone screen",
+      "enlarged tiny text on menu label"
+    ],
+    "hook_style": "top_3",
+    "voice": "en-GB-RyanNeural",
+    "clip_ids": [
+      8819933,
+      6282308,
+      7657451,
+      9810155
+    ],
+    "video_path": "output/20261225T200035Z-be20d0a2/final.mp4",
+    "thumbnail_path": "output/20261225T200035Z-be20d0a2/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-25T20:02:06.863511+00:00",
+    "status": "generated"
   }
 ]
