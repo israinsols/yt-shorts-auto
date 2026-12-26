@@ -1622,5 +1622,40 @@
     "duration_seconds": 20.98,
     "created_at": "2026-12-25T17:33:25.793410+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261226T164735Z-464da374",
+    "topic": "Umerkot ka traditional 'Khajoor ki Kheer' ko desi ghee aur local khajooron ke sath mitti ki handi mein lambi aanch par banane ka tareeqa aur iski is qadeem registani shahar aur Raja Dahir ki purani riwayat se jurhi kahani",
+    "title": "Umerkot ki Khajoor ki Kheer: Desi Ghee aur Mitti ki Handi ki Recipe",
+    "description": "Umerkot ki traditional Khajoor ki Kheer banane ka sahi tareeqa seekhein jo desi ghee aur mitti ki handi mein tayyar hoti hai.",
+    "tags": [
+      "Khajoor ki Kheer",
+      "Umerkot food",
+      "Pakistani regional foods",
+      "Desi ghee dessert",
+      "Traditional kheer recipe",
+      "Sindh food tradition"
+    ],
+    "script": "Umerkot ki khajoor ki kheer mitti ki handi mein desi ghee aur local khajooron ke sath dheemi aanch par pakti hai. Yeh desert ka shahar Raja Dahir ke qadeem ahad se jurha hai, jahan yeh meetha pakwan sadiyon se riwayat ka hissa raha hai. Iska ghaer khajoor aur doodh ka gaharha zaiqa behad lajawab hota hai.",
+    "narration_script": "Umerkot ki mashhoor khajoor ki kheer ko asli desi ghee aur maqami khajooron ke sath mitti ki handi mein lambi aur dheemi aanch par banaya jata hai. Yeh registani shahar Raja Dahir ke qadeem tarikh aur purani riwayat se mansoob kiya jata hai, halanki iski asal bunyad yahan ke qadeem khanay ki rozz marra ki riwayat par mabni hai. Doodh aur khajoor ka yeh gaharha aur lajawab mail sadiyon se yahan ke logon ki pasandeeda ghiza raha hai jo aaj bhi apni asli khushboo aur mithas ke sath tayyar ki jati hai.",
+    "keywords": [
+      "clay pot cooking over slow fire",
+      "local dates and desi ghee",
+      "thick milk kheer stirring",
+      "traditional dessert served in bowl"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      37385182,
+      35474970,
+      27738691,
+      37751741
+    ],
+    "video_path": "output/zaiqa/20261226T164735Z-464da374/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261226T164735Z-464da374/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-26T16:49:22.284364+00:00",
+    "status": "generated"
   }
 ]
