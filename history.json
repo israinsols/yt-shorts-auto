@@ -2340,5 +2340,40 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-25T20:02:06.863511+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261226T190006Z-ba63fe10",
+    "topic": "How to use Android's built-in Live Transcribe app to instantly convert spoken conversations into real-time text on your screen for accessibility without downloading third-party software.",
+    "title": "Live Transcribe: Turn Speech into Real-Time Text Instantly on Android",
+    "description": "Learn how to use Android's built-in Live Transcribe app to instantly convert spoken conversations into real-time text on your screen without downloading any third-party software.",
+    "tags": [
+      "Live Transcribe",
+      "Android accessibility",
+      "speech to text",
+      "real time transcription",
+      "phone tricks",
+      "accessibility tools",
+      "beginner tech tips"
+    ],
+    "script": "Instantly convert any spoken conversation into real-time text on your Android screen without downloading extra apps. First, open your phone settings and tap accessibility. Next, select Live Transcribe and turn it on. Finally, tap the shortcut button on your navigation bar to start reading live captions instantly.",
+    "keywords": [
+      "Android phone settings menu",
+      "Accessibility settings list on screen",
+      "Live Transcribe toggle switch turned on",
+      "Real-time text captions on phone screen"
+    ],
+    "hook_style": "story",
+    "voice": "en-US-AriaNeural",
+    "clip_ids": [
+      17518183,
+      6951021,
+      3403530,
+      7326700
+    ],
+    "video_path": "output/20261226T190006Z-ba63fe10/final.mp4",
+    "thumbnail_path": "output/20261226T190006Z-ba63fe10/thumbnail.jpg",
+    "duration_seconds": 21.94,
+    "created_at": "2026-12-26T19:01:58.043568+00:00",
+    "status": "generated"
   }
 ]
