@@ -2375,5 +2375,38 @@
     "duration_seconds": 21.94,
     "created_at": "2026-12-26T19:01:58.043568+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261227T190026Z-656404e6",
+    "topic": "How to use Android's built-in Game Dashboard feature to record gameplay and view real-time frame rates without downloading extra apps.",
+    "title": "Android Game Dashboard: Record Gameplay Without Apps",
+    "description": "Learn how to record gameplay and check real-time frame rates using Android's built-in Game Dashboard without downloading any extra apps.",
+    "tags": [
+      "Android Game Dashboard",
+      "record gameplay on android",
+      "android screen recorder",
+      "mobile gaming tips",
+      "android tricks for beginners"
+    ],
+    "script": "Want to record your gameplay and check real rates on Android without downloading extra apps? Just open any game, tap the floating Game Dashboard widget on the side of your screen, and select the FPS monitor to view your frame rate. Then, simply hit the record button right inside the same menu to save your session directly to your phone.",
+    "keywords": [
+      "hand holding phone opening mobile game",
+      "finger tapping floating game dashboard icon",
+      "fps counter numbers appearing on screen",
+      "finger pressing record button on dashboard menu"
+    ],
+    "hook_style": "question",
+    "voice": "en-US-GuyNeural",
+    "clip_ids": [
+      38410542,
+      4836568,
+      5973871,
+      41269607
+    ],
+    "video_path": "output/20261227T190026Z-656404e6/final.mp4",
+    "thumbnail_path": "output/20261227T190026Z-656404e6/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2026-12-27T19:02:42.921237+00:00",
+    "status": "generated"
   }
 ]
