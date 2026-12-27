@@ -1436,5 +1436,34 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-25T21:56:05.131094+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261227T212121Z-6597c87c",
+    "topic": "Jab aap ghar mein akele dukan se anjaan mehmaan ke liye aisi special mithai ka dabba laane jayein jo sirf mehmano ke samne khulne wali ho, aur raste mein aapka dil itna machle ke aap dabbe ka kona khol kar sirf ek barfi ka chota sa hissa tod kar kha lein aur phir dabba aise set kardein jaise wahan koi nuclear blast nahi hua tha.",
+    "title": "Anjaan Mehmaan Ki Special Mithai Ka Dabba aur Mera Pehla Gunah",
+    "description": "Ghar walon ki nazar se bach kar mehmaan ki special barfi ka ek chota sa tukra khane ki koshish aur phir dabba bilkul theek karne ka funny waqt.",
+    "tags": [
+      "desi comedy",
+      "pakistani mom reactions",
+      "mithai box",
+      "relatable reels",
+      "funny everyday life"
+    ],
+    "script": "Achanak ammi ka phone aya, beta mehmaan aane walay hain, woh special mithai ka dabba letay aana jo sirf unhi ke liye hai. Raste mein dil ne kaha bas ek chota sa kona tod kar dekh lo kaisa taste hai. Ek tukra gaya andar, aur dabba aisi safai se band kiya jaise wahan koi nuclear blast nahi hua tha.",
+    "narration_script": "Achanak ammi ka phone aya aur dil ne kaha ke beta aaj toh kuch bara hone wala hai. Ammi ne kaha woh special mehmaan aa rahe hain, dukan se woh mehmaan wali special mithai ka dabba letay aana jo sirf unhi ke samne khulna chahiye. Raste mein mera dil itna machla ke maine dabbe ka kona khol kar sirf ek barfi ka chota sa hissa tod kar kha liya. Aur phir dabba aisi safai se set kar diya ke jaise wahan koi nuclear blast nahi hua tha, sab kuch ekdum normal lag raha tha.",
+    "keywords": [
+      "character sprinting forward in mobile runner game gameplay",
+      "player shifting lanes to dodge obstacles in vertical runner gameplay",
+      "avatar collecting floating golden coins in mobile runner gameplay",
+      "runner character jumping across high gap in endless mobile gameplay"
+    ],
+    "hook_style": "top_3",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261227T212121Z-6597c87c/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261227T212121Z-6597c87c/thumbnail.jpg",
+    "duration_seconds": 20.4,
+    "created_at": "2026-12-27T21:22:43.782088+00:00",
+    "status": "generated"
   }
 ]
