@@ -2408,5 +2408,39 @@
     "duration_seconds": 20.98,
     "created_at": "2026-12-27T19:02:42.921237+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261228T235416Z-57759dba",
+    "topic": "How to use Android's built-in Private Space feature to hide sensitive apps and photos behind an extra layer of biometric security without downloading third-party locker apps.",
+    "title": "Android Private Space: How to Hide Apps Without Third-Party Tools",
+    "description": "Learn how to use Android's built-in Private Space feature to easily hide sensitive apps and photos behind biometric security.",
+    "tags": [
+      "Android Private Space",
+      "hide apps on android",
+      "android privacy tips",
+      "hide sensitive photos",
+      "beginner tech tips",
+      "android security"
+    ],
+    "script": "Stop downloading shady locker apps to hide your private photos and apps. You can use Android's built-in Private Space feature instead. Open your phone settings, go to Security and Privacy, and tap Private Space to set it up. Now, your hidden apps sit securely behind an extra biometric lock.",
+    "keywords": [
+      "smartphone settings menu open",
+      "security and privacy settings tap",
+      "private space setup screen",
+      "biometric fingerprint unlock prompt"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "en-GB-SoniaNeural",
+    "clip_ids": [
+      13929582,
+      6195943,
+      6583567,
+      8551021
+    ],
+    "video_path": "output/20261228T235416Z-57759dba/final.mp4",
+    "thumbnail_path": "output/20261228T235416Z-57759dba/thumbnail.jpg",
+    "duration_seconds": 20.95,
+    "created_at": "2026-12-28T23:56:42.781341+00:00",
+    "status": "generated"
   }
 ]
