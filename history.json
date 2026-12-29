@@ -2442,5 +2442,39 @@
     "duration_seconds": 20.95,
     "created_at": "2026-12-28T23:56:42.781341+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261229T212621Z-741067cf",
+    "topic": "How to use Android's built-in Multi-Window split-screen mode to run two apps simultaneously and drag-and-drop text or photos between them without installing extra apps.",
+    "title": "Android Split Screen: How to Run Two Apps at Once",
+    "description": "Learn how to use Android's split-screen mode to run two apps simultaneously and drag photos between them without downloading extra apps.",
+    "tags": [
+      "Android split screen",
+      "multi window Android",
+      "Android productivity tips",
+      "use two apps at once",
+      "beginner tech tips",
+      "phone tricks"
+    ],
+    "script": "Did you know you can run two apps at once on Android without installing anything extra? Just open your recent apps screen, tap the app icon at the top, and select split screen. Then pick your second app. You can now easily drag and drop text or photos directly between them.",
+    "keywords": [
+      "Android recent apps screen view",
+      "tapping app icon for split screen menu",
+      "selecting second app from app drawer",
+      "dragging photo between two open apps"
+    ],
+    "hook_style": "did_you_know",
+    "voice": "en-GB-RyanNeural",
+    "clip_ids": [
+      3625771,
+      7196327,
+      6962128,
+      6912204
+    ],
+    "video_path": "output/20261229T212621Z-741067cf/final.mp4",
+    "thumbnail_path": "output/20261229T212621Z-741067cf/thumbnail.jpg",
+    "duration_seconds": 20.97,
+    "created_at": "2026-12-29T21:28:24.124707+00:00",
+    "status": "generated"
   }
 ]
