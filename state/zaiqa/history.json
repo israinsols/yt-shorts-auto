@@ -1691,5 +1691,40 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-27T17:19:10.045848+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261230T183728Z-bf8759da",
+    "topic": "Sahiwal ka traditional 'Kachhi Lassi' aur 'Peday' ka nashta mitti ke kulhar mein pesh karne ka tareeqa aur iski is qadeem dairy hub aur livestock ki purani riwayat se jurhi kahani",
+    "title": "Sahiwal ki Kachhi Lassi aur Peday: Qadeem Dairy Riwayat",
+    "description": "Sahiwal ke traditional Kachhi Lassi aur Peday ka mitti ke kulhar mein nashta karnay ka tareeqa aur iski qadeem livestock riwayat ki kahani janiye.",
+    "tags": [
+      "Sahiwal Kachhi Lassi",
+      "Traditional Peday",
+      "Pakistani Regional Foods",
+      "Sahiwal Dairy Hub",
+      "Desi Nashta",
+      "Food History Pakistan"
+    ],
+    "script": "Sahiwal ki pehchan yahan ka qadeem dairy hub hai, jahan sardi ho ya garmi, din ki shuruat thandi Kachhi Lassi aur khoye walay Peday se ki jati hai. Is traditional nashtay ko mitti ke kulhar mein pesh karne ka riwaj sadiyon purana hai. Local livestock ki wajah se doodh ki yeh khalis aur lajawab khasiyat aaj bhi zinda hai.",
+    "narration_script": "Sahiwal ka shahar apne behtareen livestock aur qadeem dairy hub ki wajah se poori dunya mein ek alag pehchan rakhta hai. Yahan ka sab se maqbool aur traditional nashta thandi thandi Kachhi Lassi aur khoye walay laziz Peday hain, jinhein hamesha khalis mitti ke kulhar mein pesh kiya jata hai. Is puranay riwaj ki bunyad yahan ke maqami aur behtareen dairy formon par hai, jo sadiyon se pure doodh ki farahmi ko yakeeni banate hain. Mitti ke kulhar mein yeh thandi lassi aur mithaas se bharpoor peday na sirf garmiyon mein sakoon dete hain, balkay yahan ki saqafat aur purani pehchan ki mukammal akkaasi karte hain.",
+    "keywords": [
+      "Traditional clay kulhar filled with lassi and peday",
+      "Sahiwal local dairy farm livestock and cows",
+      "Pouring fresh frothy milk into traditional clay cup",
+      "Serving sweet peday beside traditional clay lassi"
+    ],
+    "hook_style": "top_3",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      8064120,
+      16288737,
+      8064134,
+      41340152
+    ],
+    "video_path": "output/zaiqa/20261230T183728Z-bf8759da/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261230T183728Z-bf8759da/thumbnail.jpg",
+    "duration_seconds": 21.48,
+    "created_at": "2026-12-30T18:38:55.087550+00:00",
+    "status": "generated"
   }
 ]
