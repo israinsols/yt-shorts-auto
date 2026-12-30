@@ -2476,5 +2476,39 @@
     "duration_seconds": 20.97,
     "created_at": "2026-12-29T21:28:24.124707+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261230T205053Z-e4f07a8a",
+    "topic": "How to use Android's built-in Magnification shortcut to instantly zoom in on small details across your entire screen using a triple-tap gesture without installing extra apps.",
+    "title": "Android Magnification Shortcut: How to Zoom Your Screen Instantly",
+    "description": "Learn how to use the Android Magnification shortcut to instantly zoom in on small details across your screen using a triple-tap gesture without installing extra apps.",
+    "tags": [
+      "Android Magnification shortcut",
+      "zoom phone screen Android",
+      "Android accessibility features",
+      "accessibility tool Android",
+      "beginner tech tips",
+      "phone tricks"
+    ],
+    "script": "Zoom in on any part of your Android screen instantly without downloading extra apps. Open your phone settings, tap accessibility, and select magnification. Turn on the shortcut toggle. Now, simply triple-tap anywhere on your screen to zoom in on tiny text or fine details instantly.",
+    "keywords": [
+      "finger tapping phone settings menu",
+      "scrolling down accessibility settings list",
+      "toggling magnification switch on",
+      "triple-tapping screen to zoom in"
+    ],
+    "hook_style": "top_3",
+    "voice": "en-US-AriaNeural",
+    "clip_ids": [
+      10397453,
+      6964794,
+      7206151,
+      8522975
+    ],
+    "video_path": "output/20261230T205053Z-e4f07a8a/final.mp4",
+    "thumbnail_path": "output/20261230T205053Z-e4f07a8a/thumbnail.jpg",
+    "duration_seconds": 20.42,
+    "created_at": "2026-12-30T20:52:02.323224+00:00",
+    "status": "generated"
   }
 ]
