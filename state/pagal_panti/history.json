@@ -1465,5 +1465,35 @@
     "duration_seconds": 20.4,
     "created_at": "2026-12-27T21:22:43.782088+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261231T223543Z-96172d0a",
+    "topic": "Jab aap ghar mein akele dukan se aisi special soft drink ki bottle laane jayein jo sirf mehmano ke liye ho, aur raste mein aapka dil itna machle ke aap bottle ka dhakkan thoda sa khol kar sirf ek ghoont pee lein aur phir dhakkan aise tight band kardein jaise wahan koi undercover agency ka operation chal raha ho.",
+    "title": "Mehmonon ki special soft drink aur mera secret mission",
+    "description": "Ghar mein akele mehmano wali cold drink ka pehla ghoont peenay ka maza hi kuch aur hai.",
+    "tags": [
+      "desi comedy",
+      "pakistani mom",
+      "relatable reels",
+      "soft drink",
+      "funny shorts",
+      "family humor"
+    ],
+    "script": "Jab ammi ne special soft drink ki bottle laane bheja, toh raste mein dil machal gaya. Maine dhakkan halka sa khol kar sirf ek ghoont piya aur phir aise tight band kiya jaise koi undercover secret agent ka operation chal raha ho. Ab bas dua hai ke ammi ko pata na chale warna agla mission seedha chand par hoga!",
+    "narration_script": "Jab ammi ne ghar ke khas mehmano ke liye special soft drink ki bottle laane bheja, toh raste mein hamara masoom sa dil machal gaya. Raste mein hi humne bottle ka dhakkan halka sa khol kar sirf ek chhota sa ghoont andar utar liya. Phir dhakkan ko itna mazboot aur ahtiyat se tight band kiya ke jaise wahan koi khufia undercover agency ka international operation chal raha ho. Dil yehi dua kar raha hai ke ammi ko is raaz ka hargiz pata na chale, warna hamara agla mission zameen se seedha chand par shift ho jayega!",
+    "keywords": [
+      "character running and collecting coins gameplay",
+      "character jumping over obstacles gameplay",
+      "character sliding under barriers gameplay",
+      "character sprinting fast in endless runner gameplay"
+    ],
+    "hook_style": "story",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20261231T223543Z-96172d0a/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20261231T223543Z-96172d0a/thumbnail.jpg",
+    "duration_seconds": 20.88,
+    "created_at": "2026-12-31T22:36:35.925412+00:00",
+    "status": "generated"
   }
 ]
