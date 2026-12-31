@@ -2510,5 +2510,38 @@
     "duration_seconds": 20.42,
     "created_at": "2026-12-30T20:52:02.323224+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261231T205940Z-0dbfeb15",
+    "topic": "How to use Android's built-in Screen Recording feature in the quick settings panel to capture high-quality video of your display with audio without installing third-party apps.",
+    "title": "Android Screen Recording Without Apps",
+    "description": "Learn how to use Android's built-in Screen Recording feature to capture your display with audio easily.",
+    "tags": [
+      "Android Screen Recording",
+      "screen recorder android",
+      "record phone screen",
+      "android tips",
+      "phone tricks for beginners"
+    ],
+    "script": "You can record your Android screen with audio instantly without downloading any third-party apps. First, swipe down twice from the top of your screen to open the full Quick Settings panel. Next, find and tap the Screen Recorder icon, choose your audio settings, and press start. Your phone will immediately begin capturing high-quality video of your display.",
+    "keywords": [
+      "swiping down the quick settings panel on an android phone",
+      "tapping the screen recorder icon",
+      "selecting audio settings on the prompt",
+      "red recording indicator showing on the top of the display"
+    ],
+    "hook_style": "story",
+    "voice": "en-US-GuyNeural",
+    "clip_ids": [
+      13929694,
+      8360174,
+      7586168,
+      15434928
+    ],
+    "video_path": "output/20261231T205940Z-0dbfeb15/final.mp4",
+    "thumbnail_path": "output/20261231T205940Z-0dbfeb15/thumbnail.jpg",
+    "duration_seconds": 21.67,
+    "created_at": "2026-12-31T21:02:01.106130+00:00",
+    "status": "generated"
   }
 ]
