@@ -1726,5 +1726,41 @@
     "duration_seconds": 21.48,
     "created_at": "2026-12-30T18:38:55.087550+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20261231T182854Z-623dbfce",
+    "topic": "Vehari ka traditional 'Doda' (Bajra Roti) ko desi ghee aur gur ke sath mitti ke taway par banane ka tareeqa aur iski is qadeem z زرi shahar ki purani dehati riwayat se jurhi kahani",
+    "title": "Doda Roti Recipe: Vehari Ki Qadeem Dehati Riwayat Aur Banane Ka Tareeqa",
+    "description": "Vehari ke traditional Doda yaani Bajra Roti ko mitti ke taway par desi ghee aur gur ke sath banane ka asaan tareeqa aur iski dehati kahani.",
+    "tags": [
+      "Doda Roti",
+      "Bajra Roti",
+      "Vehari Food",
+      "Desi Ghee Gur",
+      "Pakistani Regional Food",
+      "Traditional Recipes",
+      "Dehati Riwayat"
+    ],
+    "script": "Vehari ka qadeem Doda yaani Bajra Roti tayyar hai jo desi ghee aur gur ke sath mitti ke taway par banai jati hai. Sadiyon se ye dehati riwayat yahan ke z زرi wajood ki pehchan rahi hai. Bajre ka ata gundh kar mitti ke taway par pakaen, phir garam Dode par khalis desi ghee aur gur laga kar pesh karen.",
+    "narration_script": "Vehari ka qadeem Doda yaani khalis bajray ki roti wahan ki dehati riwayat ka ek aham hissa hai, jise sadiyon se z زرi mahol mein mitti ke taway par banaya jata hai. Isay banane ke liye bajray ke ate ko pani se goondh kar hathon ki madad se chota peda banaya jata hai, aur phir garam mitti ke taway par halki aanch par paka kar dono taraf se sekte hain. Jab ye roti tayyar ho jati hai, toh is par khalis desi ghee aur gur khul kar lagaya jata hai, jo iska asal riwayati zaiqa aur taqat deta hai.",
+    "keywords": [
+      "Bajra flour dough",
+      "Earthen tawa cooking",
+      "Desi ghee pouring",
+      "Gur and Roti serving"
+    ],
+    "hook_style": "story",
+    "voice": "ur-PK-UzmaNeural",
+    "clip_ids": [
+      6092039,
+      41295469,
+      8676948,
+      30119040
+    ],
+    "video_path": "output/zaiqa/20261231T182854Z-623dbfce/final.mp4",
+    "thumbnail_path": "output/zaiqa/20261231T182854Z-623dbfce/thumbnail.jpg",
+    "duration_seconds": 20.66,
+    "created_at": "2026-12-31T18:31:17.945965+00:00",
+    "status": "generated"
   }
 ]
