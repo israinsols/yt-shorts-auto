@@ -2543,5 +2543,39 @@
     "duration_seconds": 21.67,
     "created_at": "2026-12-31T21:02:01.106130+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20270101T212523Z-eb7fea8f",
+    "topic": "How to use Android's built-in Magnifier shortcut button on your navigation bar to instantly zoom in on hard-to-read text anywhere on your screen without installing extra apps.",
+    "title": "Android Magnifier Shortcut: Zoom In on Any Text Instantly",
+    "description": "Learn how to use Android's built-in Magnifier shortcut button on your navigation bar to instantly zoom in on hard-to-read text without extra apps.",
+    "tags": [
+      "Android Magnifier shortcut",
+      "zoom in on text Android",
+      "accessibility features Android",
+      "read small text phone",
+      "Android beginner tips",
+      "phone tricks"
+    ],
+    "script": "Want to instantly read tiny text on your phone without downloading extra apps? Just turn on Android's built-in Magnifier shortcut. Open your phone settings, go to accessibility, and enable the magnification button on your navigation bar. Now, tap that button anytime to bring up a movable magnifying glass and zoom in on any hard-to-read screen instantly.",
+    "keywords": [
+      "person tapping phone settings menu",
+      "scrolling down accessibility settings",
+      "toggling on navigation bar magnifier button",
+      "dragging magnifying glass over small screen text"
+    ],
+    "hook_style": "question",
+    "voice": "en-GB-SoniaNeural",
+    "clip_ids": [
+      5075207,
+      6610231,
+      7432024,
+      3831743
+    ],
+    "video_path": "output/20270101T212523Z-eb7fea8f/final.mp4",
+    "thumbnail_path": "output/20270101T212523Z-eb7fea8f/thumbnail.jpg",
+    "duration_seconds": 24.26,
+    "created_at": "2027-01-01T21:28:45.007726+00:00",
+    "status": "generated"
   }
 ]
