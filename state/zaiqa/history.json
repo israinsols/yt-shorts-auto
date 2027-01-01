@@ -1762,5 +1762,40 @@
     "duration_seconds": 20.66,
     "created_at": "2026-12-31T18:31:17.945965+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20270101T184558Z-291c1d8a",
+    "topic": "Badin ka traditional 'Balocho Fish Curry' ko local fresh samundari machli aur rai ke tel mein mitti ki handi mein banane ka tareeqa aur iski wahan ke qadeem coastal mahigiron ki purani riwayat",
+    "title": "Balocho Fish Curry Recipe: Badin ki Qadeem Samundari Machli",
+    "description": "Seekhiye Badin ki traditional Balocho Fish Curry ko mitti ki handi aur rai ke tel mein banane ka asaan tareeqa aur iski qadeem sahilai riwayat.",
+    "tags": [
+      "Balocho Fish Curry",
+      "Badin traditional food",
+      "Pakistani regional foods",
+      "Sindh coastal recipe",
+      "mitti ki handi fish",
+      "desi fish curry"
+    ],
+    "script": "Kya aapne kabhi Badin ki qadeem Balocho Fish Curry khai hai? Yeh local fresh samundari machli, khalis rai ke tel aur mitti ki handi mein taiyar hoti hai. Yeh purani sahilai mahigiron ki riwayat ka hissa hai, jismein desi masalon aur mustard oil ka purana istamal shamil hai, jo iska asli zaiqa barhata hai.",
+    "narration_script": "Kya aapne kabhi Sindh ke sahilai ilaqa Badin ki mashhoor aur qadeem Balocho Fish Curry ka zaiqa chakha hai? Yeh laziz dish wahan ke purane mahigiron ki sadiyon purani riwayat ka ek aham hissa hai, jise aaj bhi bilkul khalis tareeqon se banaya jata hai. Is lajawab curry ko banane ke liye sab se pehle local fresh samundari machli li jati hai, phir ise khalis rai yaani mustard oil ke sath ek mitti ki handi mein pakaya jata hai. Mitti ki handi aur rai ke tel ka yeh purana sangam is machli ko ek alag hi sondha aur lajawab zaiqa deta hai jo iski riwayati pehchan hai.",
+    "keywords": [
+      "fresh sea fish in Badin market",
+      "mustard oil pouring in clay pot",
+      "cooking fish curry in clay pot",
+      "traditional Balocho fish curry serving"
+    ],
+    "hook_style": "question",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [
+      25809333,
+      8233831,
+      37489505,
+      30044481
+    ],
+    "video_path": "output/zaiqa/20270101T184558Z-291c1d8a/final.mp4",
+    "thumbnail_path": "output/zaiqa/20270101T184558Z-291c1d8a/thumbnail.jpg",
+    "duration_seconds": 22.13,
+    "created_at": "2027-01-01T18:47:50.645971+00:00",
+    "status": "generated"
   }
 ]
