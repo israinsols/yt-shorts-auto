@@ -1495,5 +1495,34 @@
     "duration_seconds": 20.88,
     "created_at": "2026-12-31T22:36:35.925412+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20270101T223901Z-0d4161bf",
+    "topic": "Jab aap ghar mein akele dukan se aisi special ice cream ki brick laane jayein jo sirf guest ke liye ho, aur raste mein garmi ki wajah se wo adhi pighal jaye, toh aap ghar ke darwaze par khare hokar panic mode mein yeh sochne lagte hain ke ab is liquid ko wapas solid kaise banaya jaye.",
+    "title": "Guest wali ice cream brick aur garmi ka azaab",
+    "description": "Jab mehmano ki special ice cream raste ki garmi se pighal jaye aur ghar ke darwaze par panic shuru ho jaye.",
+    "tags": [
+      "desi comedy",
+      "pakistani comedy",
+      "relatable humor",
+      "ice cream struggle",
+      "funny shorts"
+    ],
+    "script": "Arey bhai, yeh kya ho gaya! Guest wali special ice cream brick toh raste ki sakht garmi mein poori liquid ban gayi hai. Ab mummy ne dekha toh meri khair nahi hai. Is soup ko wapas solid kaise banau? Freezer mein rakhun ya fridge ke upar? Oh no, ammi darwaza khol rahi hain, bachao!",
+    "narration_script": "Kya kabhi aapke sath aisa hua hai ke aap dukan se mehmano ke liye ek khaas ice cream ki brick lekar aaye hon, aur raste ki behad garmi ki wajah se wo raste mein hi adhi pighal kar sharbat ban gayi ho? Phir jab aap ghar ke darwaze par pahunchte hain, toh aapka dimag sun ho jata hai aur aap sochne lagte hain ke ab is liquid ko wapas solid kaise banaya jaye taake kisi ko shak na ho. Yeh lamha kisi horror movie se kam nahi hota hai dost.",
+    "keywords": [
+      "character sprinting obstacle course gameplay",
+      "character jumping over barrier gameplay",
+      "character shifting lanes rapidly gameplay",
+      "character collecting bonus coins gameplay"
+    ],
+    "hook_style": "question",
+    "voice": "ur-PK-AsadNeural",
+    "clip_ids": [],
+    "video_path": "output/pagal_panti/20270101T223901Z-0d4161bf/final.mp4",
+    "thumbnail_path": "output/pagal_panti/20270101T223901Z-0d4161bf/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2027-01-01T22:40:49.427164+00:00",
+    "status": "generated"
   }
 ]
