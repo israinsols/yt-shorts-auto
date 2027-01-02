@@ -2577,5 +2577,39 @@
     "duration_seconds": 24.26,
     "created_at": "2027-01-01T21:28:45.007726+00:00",
     "status": "generated"
+  },
+  {
+    "id": "20270102T193451Z-2aaf8787",
+    "topic": "How to use Android's built-in Magnifier quick-setting tile to instantly zoom in on hard-to-read text anywhere on your screen without installing extra apps.",
+    "title": "Android Magnifier Tile: Zoom In on Any Screen Instantly",
+    "description": "Learn how to use Android's built-in Magnifier quick-setting tile to instantly zoom in on hard-to-read text without downloading extra apps.",
+    "tags": [
+      "Android Magnifier tile",
+      "zoom in on screen Android",
+      "Android accessibility tips",
+      "read small text Android",
+      "phone accessibility tricks",
+      "Android beginner tips"
+    ],
+    "script": "Struggling to read tiny text on your phone? You do not need a third-party app. Just swipe down twice to open your quick settings, tap the Edit button, and drag the Magnifier tile to your active panel. Now, tap it anytime to instantly zoom in on any text on your screen.",
+    "keywords": [
+      "finger swiping down Android notification shade",
+      "finger tapping edit pencil icon in quick settings",
+      "dragging magnifier icon to active panel",
+      "finger tapping magnifier tile to zoom text"
+    ],
+    "hook_style": "myth_vs_fact",
+    "voice": "en-GB-RyanNeural",
+    "clip_ids": [
+      8026540,
+      41758498,
+      6120117,
+      18069164
+    ],
+    "video_path": "output/20270102T193451Z-2aaf8787/final.mp4",
+    "thumbnail_path": "output/20270102T193451Z-2aaf8787/thumbnail.jpg",
+    "duration_seconds": 20.98,
+    "created_at": "2027-01-02T19:36:22.193399+00:00",
+    "status": "generated"
   }
 ]
